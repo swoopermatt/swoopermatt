@@ -349,7 +349,7 @@ h1,h2,h3{line-height:1.25}.sum-title{line-height:1.25}p,li{line-height:1.75}
 
 <section class="band" id="books">
   <div class="wrap">
-    <details class="shelf" id="shelf" open>
+    <details class="shelf" id="shelf">
       <summary>
         <span><span class="sum-title">ことばをえらんでください</span>
         <span class="sum-sub">18言語・無料PDF・ことばをえらんで、ダウンロード</span></span>
@@ -517,10 +517,12 @@ h1,h2,h3{line-height:1.25}.sum-title{line-height:1.25}p,li{line-height:1.75}
 
   // Each language opens its own PDF in Google Drive.
   const DRIVE = "#books";
+  // Newest editions live on this site.
+  const OWN = {English: "pdf/Swoop_English.pdf", Thai: "pdf/Swoop_Thai.pdf"};
   const IDS = {"English": "1CPnGrU3H22RrWNFAn2utb0e0dbXNFPFO", "Francais": "1atFnUZTLp4-WrPcLUDxKq31ECErlG4JQ", "Thai": "1ZhCfy-pBRvlejQRn0a--PW5DvOEP5OzO", "Lao": "1F5CddKyc67X9cTbDPrOCEBtK7vruDuH7", "Espanol": "1XT27VOp4yK0b8ONtakuY_qk4EYG34_FP", "Portugues": "1HR_2epAqkZuhki8ZInSVDhE2zUCPKETN", "Deutsch": "1kbRPiQsdyPj46hQ83iBSc0Zsf5_x-lMA", "Italiano": "1cyTDymLf8a9o6iaYQj4swpSa_R2A3Ldh", "Bahasa_Indonesia": "1gLZBn32yLNLRKzIqKjvmJQwhSTDHic_7", "Bahasa_Melayu": "1ZPOaRQAtLWyB3n0YEBQR_mHRrD8Y0YpM", "Filipino": "1L3zgFSGkYFkejjKF-LrHpDD4-ZpUAxrq", "Tieng_Viet": "1q0WMAjpDycS-F1pFJ7pnKxm1YE8r4XF2", "Chinese": "1m8P6yMbYBQvGuNDAk3exYKMKSWsmzmvi", "Japanese": "1IiUBEzFs3emHBLsNZFG_vqH5cpP6je6S", "Korean": "12JyROGJV6zS--fMZkiYdMV11GnzhvCao", "Hindi": "1fyYGoq3rWALNDmN401WBguY3oBHJ-JFQ", "Russkiy": "1th92rCBRqHEzY5kJWP1LJ7Mjk4rVN4yt", "Arabic": "1DQIsAzXEClXvvFJQc1MMP8DeHVP9YmTb"};
   for (const a of grid.querySelectorAll("a.dl")) {
     const key = a.dataset.file.replace(/^Swoop_/, "").replace(/\.pdf$/, "");
-    a.href = IDS[key] ? "https://drive.google.com/file/d/" + IDS[key] + "/view" : DRIVE;
+    a.href = OWN[key] || (IDS[key] ? "https://drive.google.com/file/d/" + IDS[key] + "/view" : DRIVE);
     a.target = "_blank"; a.rel = "noopener";
     a.textContent = "ダウンロード";
   }
