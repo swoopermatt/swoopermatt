@@ -25,5 +25,6 @@ footer{background:#0c1610;color:#d6e2d6;font-size:15px}footer h3{color:#fff}foot
 :root:lang(ja){--h:"M PLUS Rounded 1c",Grandstander,system-ui,sans-serif;--b:"M PLUS Rounded 1c",system-ui,sans-serif}
 :root:lang(hi){--h:"Baloo 2",Grandstander,system-ui,sans-serif;--b:Mukta,system-ui,sans-serif}
 :root:lang(ar){--h:"Baloo Bhaijaan 2",Grandstander,system-ui,sans-serif;--b:Tajawal,system-ui,sans-serif}
+@media(max-width:859px){.lang{position:static}.lang div{inset-inline-end:max(5vw,20px);top:62px;max-height:72vh;overflow-y:auto}}
 :is(h1,h2,h3,.btn,summary,.num):lang(th),:is(h1,h2,h3,.btn,summary,.num):lang(hi),:is(h1,h2,h3,.btn,summary,.num):lang(ar){line-height:1.32}:is(h1,h2,h3,.btn,summary,.num):lang(ja),:is(h1,h2,h3):lang(vi){line-height:1.25}.btn small{display:block;font-size:.72em;margin-top:3px}.stamp:lang(ja){font-size:9.5px!important}:is(h1,h2,h3):lang(ja){word-break:auto-phrase}
 .btn:is(:lang(th),:lang(hi),:lang(ar),:lang(ja)){padding-block:12px}h2:is(:lang(de),:lang(fil),:lang(hu),:lang(fr),:lang(ja),:lang(th)){font-size:clamp(29px,4.6vw,48px)}
