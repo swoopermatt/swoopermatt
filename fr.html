@@ -193,7 +193,7 @@ footer .wrap{border-top:2px solid var(--line);padding-top:18px}
 @media(max-width:760px){.hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}.book{width:min(300px,78%)}}
 h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:break-word}.lang .acts .btn{font-size:14px}
 </style>
-<style>.seen ul{align-items:start}.seen li small{display:block;margin-top:5px;font:700 14px/1.3 Nunito,system-ui,sans-serif;color:#f9e3b6}.vbox.wide{aspect-ratio:16/9}.vbox iframe{display:block;width:100%;height:100%;border:0}.vid[hidden]{display:none}.vbox a.vlink{display:block;width:100%;height:100%;position:relative}.vbox a.vlink img{display:block;width:100%;height:100%;object-fit:cover}.vbox a.vlink::after{content:"";position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:#f47b20 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M9 6l9 6-9 6z%27 fill=%27%23fff%27/%3E%3C/svg%3E") center/38px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.35)}</style>
+<style>.seen ul{align-items:start}.seen li small{display:block;margin-top:5px;font:700 14px/1.3 Nunito,system-ui,sans-serif;color:#f9e3b6}.about.solo .wrap{grid-template-columns:minmax(0,760px)}#give .wrap{justify-content:center}.btn.soon{cursor:default}.vbox.wide{aspect-ratio:16/9}.vbox iframe{display:block;width:100%;height:100%;border:0}.vid[hidden]{display:none}.vbox a.vlink{display:block;width:100%;height:100%;position:relative}.vbox a.vlink img{display:block;width:100%;height:100%;object-fit:cover}.vbox a.vlink::after{content:"";position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:#f47b20 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M9 6l9 6-9 6z%27 fill=%27%23fff%27/%3E%3C/svg%3E") center/38px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.35)}</style>
 <style id="stampcss">
 .book{container-type:inline-size}
 .stamp{position:absolute;left:-5cqw;top:-6cqw;width:31cqw;height:31cqw;border-radius:50%;background:#f47b20;color:#1f1300;border:.9cqw solid #fff;box-shadow:0 2cqw 4cqw -1cqw rgba(0,0,0,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:1.6cqw;text-align:center;transform:rotate(-9deg);font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:700;line-height:1.15;z-index:2}
@@ -278,11 +278,24 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
       </ul>
       <div class="row top">
         <a class="btn dark big" href="#books">Obtenir le livre gratuit</a>
-        <a class="btn primary big" href="https://www.paypal.com/ncp/payment/TCLG4RCJYHN9Q" target="_blank" rel="noopener">Faire un don : PayPal, Apple Pay ou carte</a>
+        <a class="btn primary big" href="#give">Faire un don : PayPal, Apple Pay ou carte</a>
         <a class="btn ghost" href="https://youtu.be/PcZlaAKrTKM" target="_blank" rel="noopener">Voir la vidéo</a>
       </div>
-      <p class="pledge"><b>20 % de chaque don en argent sont reversés chaque mois à une école, un orphelinat ou un village.</b> Le reste m’aide à payer mes voyages, mes transports et mon hébergement, pour continuer à offrir des livres aux enfants.<span class="nc">Je ne suis pas une association caritative enregistrée. Je suis une seule personne, et je fais cela parce que j’y crois. Votre don me soutient directement et n’est pas déductible des impôts.</span></p>
       <p class="tip"><b>Enseignants et parents</b>Montrez d’abord aux enfants la <a href="#videos">vidéo de la vraie histoire</a> : ils verront que Swoop et Matt existent vraiment. Lisez ensuite le livre ensemble.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band about solo" id="matt">
+  <div class="wrap">
+    <div>
+      <h2>Bonjour, je m’appelle Matt</h2>
+      <p>J’étais pompier en Nouvelle-Zélande quand j’ai trouvé Swoop, un bébé pie blessé, au bord de la route. Je l’ai ramenée chez moi, et elle est devenue la meilleure amie de mon chat Mogli. Leur histoire est devenue ce livre, n°1 des ventes de livres pour enfants en Nouvelle-Zélande.</p>
+      <p>Aujourd’hui, je voyage à travers le monde pour offrir ce livre aux enfants, dans leur propre langue.</p>
+      <div class="row">
+        <a class="btn ghost" href="https://youtu.be/PcZlaAKrTKM" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn ghost" href="https://www.instagram.com/swoopermatt" target="_blank" rel="noopener">Instagram @swoopermatt</a>
+      </div>
     </div>
   </div>
 </section>
@@ -334,11 +347,10 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
     <details class="shelf" id="shelf" open>
       <summary>
         <span><span class="sum-title">Choisissez votre langue</span>
-        <span class="sum-sub">18 langues · PDF gratuit · choisissez une langue, puis téléchargez ou faites un don</span></span>
+        <span class="sum-sub">18 langues · PDF gratuit · choisissez une langue, puis téléchargez</span></span>
         <span class="chev" aria-hidden="true"></span>
       </summary>
       <div class="shelf-body">
-        <div class="dbar"><p>Le livre est gratuit. Un don m’aide à l’offrir à plus d’enfants.</p><a class="btn primary big" href="https://www.paypal.com/ncp/payment/TCLG4RCJYHN9Q" target="_blank" rel="noopener">Faire un don : PayPal, Apple Pay ou carte</a></div>
         <input class="search" id="q" type="search" placeholder="Rechercher une langue…" aria-label="Rechercher une langue">
         <div class="grid" id="grid"></div>
         <p class="empty" id="empty">Aucune langue ne correspond à cette recherche.</p>
@@ -356,36 +368,16 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
       <h2>Le pompier Matt et le grand sac de graines</h2>
       <p>Le pompier Matt parcourt le monde à moto, à cheval, à dos de chameau et sur un kererū géant (un pigeon de Nouvelle-Zélande), en semant des graines partout où il passe. Tout le monde le trouve ridicule, jusqu’au jour où la terre affamée est enfin nourrie. Une belle histoire de bonté, d’espoir et du pouvoir d’une seule petite graine.</p>
       <div class="row">
-        <button class="btn primary big" type="button" id="seeds-dl">Télécharger le livre illustré (PDF en anglais)</button>
+        <span class="btn primary big soon" id="seeds-buy">5 $ US · Bientôt en vente</span>
       </div>
       <p class="ai" style="margin-top:14px">Livre illustré en anglais pour les 8 à 12 ans. Illustré à l’aide de l’IA.</p>
     </div>
-    <button class="cover-btn" type="button" id="seeds-dl2" aria-label="Télécharger Le pompier Matt et le grand sac de graines (en anglais)"><img src="seeds-cover.jpg" alt="Couverture du livre Le pompier Matt et le grand sac de graines : Matt à moto, semant des graines" width="900" height="938"></button>
+    <span class="cover-btn" style="cursor:default"><img src="seeds-cover.jpg" alt="Couverture du livre Le pompier Matt et le grand sac de graines : Matt à moto, semant des graines" width="900" height="938"></span>
   </div>
 </section>
 
-<dialog id="give-dlg" aria-labelledby="give-title">
-  <form method="dialog" class="x-row"><button class="x" aria-label="Fermer">×</button></form>
-  <h3 id="give-title">Souhaitez-vous faire un don ?</h3>
-  <p>Le livre est gratuit. Si vous souhaitez m’aider à continuer d’offrir des livres aux enfants et à poursuivre mon voyage, chaque don, petit ou grand, compte énormément. Il est entièrement facultatif. Merci du fond du cœur !</p>
-  <p class="pick">Votre livre : <b id="give-book"></b></p>
-  <a class="btn ghost big full dl-now" href="https://drive.google.com/file/d/1oqNxOOPCsuy-BCh8hQfLXexWaKF2Ng2L/view" target="_blank" rel="noopener">Télécharger sans faire de don</a>
-  <p class="pledge"><b>20 % de chaque don en argent sont reversés chaque mois à une école, un orphelinat ou un village.</b> Le reste m’aide à payer mes voyages, mes transports et mon hébergement, pour continuer à offrir des livres aux enfants.<span class="nc">Je ne suis pas une association caritative enregistrée. Je suis une seule personne, et je fais cela parce que j’y crois. Votre don me soutient directement et n’est pas déductible des impôts.</span></p>
-  <a class="btn primary big full" id="give-pay" href="https://www.paypal.com/ncp/payment/TCLG4RCJYHN9Q" target="_blank" rel="noopener">Faire un don : PayPal, Apple Pay ou carte</a>
-  <div class="wise give-wise"><span class="or">Ou envoyer avec</span><img src="wise.png" alt="Wise" width="506" height="213"><strong dir="ltr">@matthewraymondo</strong></div>
-</dialog>
-
-<section class="band about">
+<section class="band about solo" id="give">
   <div class="wrap">
-    <div>
-      <h2>Bonjour, je m’appelle Matt</h2>
-      <p>J’étais pompier en Nouvelle-Zélande quand j’ai trouvé Swoop, un bébé pie blessé, au bord de la route. Je l’ai ramenée chez moi, et elle est devenue la meilleure amie de mon chat Mogli. Leur histoire est devenue ce livre, n°1 des ventes de livres pour enfants en Nouvelle-Zélande.</p>
-      <p>Aujourd’hui, je voyage à travers le monde pour offrir ce livre aux enfants, dans leur propre langue.</p>
-      <div class="row">
-        <a class="btn ghost" href="https://youtu.be/PcZlaAKrTKM" target="_blank" rel="noopener">YouTube</a>
-        <a class="btn ghost" href="https://www.instagram.com/swoopermatt" target="_blank" rel="noopener">Instagram @swoopermatt</a>
-      </div>
-    </div>
     <div class="give">
       <h3>Aidez le livre à rester gratuit</h3>
       <p>Votre don me soutient pendant que je parcours le monde pour offrir ce livre en personne à des enfants dans le besoin. Merci du fond du cœur !</p>
@@ -396,7 +388,6 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
   </div>
   <div class="wrap next"><a class="btn primary big" href="#books">Choisissez votre langue et téléchargez le livre gratuit</a></div>
 </section>
-
 
 <section class="band pitch" id="partner">
   <div class="wrap">
@@ -471,8 +462,8 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
 </section>
 
 <footer>
-  <div class="wrap">© Matt Owens. Tous droits réservés. Ce livre est gratuit : il ne peut être ni vendu, ni utilisé à des fins commerciales ou pour un quelconque profit personnel. Illustrations de L’histoire de Swoop : Emma Gustafson. Le pompier Matt et le grand sac de graines : illustré à l’aide de l’IA.</div>
-  <div class="wrap legal" style="margin-top:12px;font-size:14px;opacity:.9"><b>Confidentialité :</b> cette page ne vous demande aucune information et n’utilise ni suivi ni publicité. Ses polices sont chargées depuis Google Fonts. Si vous faites un don, PayPal ou Wise traite le paiement selon sa propre politique de confidentialité, et les livres s’ouvrent dans Google Drive. <b>Conditions :</b> les livres sont gratuits pour un usage personnel, familial et scolaire. Merci de ne pas les vendre ni les utiliser à des fins commerciales. Des questions ? Écrivez à @swoopermatt sur Instagram.</div>
+  <div class="wrap">© Matt Owens. Tous droits réservés. L’histoire de Swoop est gratuite. Ces livres ne peuvent être ni revendus, ni utilisés à des fins commerciales ou pour un quelconque profit personnel. Illustrations de L’histoire de Swoop : Emma Gustafson. Le pompier Matt et le grand sac de graines : illustré à l’aide de l’IA.</div>
+  <div class="wrap legal" style="margin-top:12px;font-size:14px;opacity:.9"><b>Confidentialité :</b> cette page ne vous demande aucune information et n’utilise ni suivi ni publicité. Ses polices sont chargées depuis Google Fonts, et la vidéo de The Dodo est lue depuis YouTube, qui a sa propre politique de confidentialité. Si vous faites un don, PayPal ou Wise traite le paiement selon sa propre politique de confidentialité, et les livres s’ouvrent dans Google Drive. <b>Conditions :</b> L’histoire de Swoop est gratuite pour un usage personnel, familial et scolaire. Merci de ne pas vendre les livres ni les utiliser à des fins commerciales. Des questions ? Écrivez à @swoopermatt sur Instagram.</div>
 </footer>
 
 <script>
@@ -504,7 +495,6 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
     <article class="lang" data-k="${(nat + " " + en + " " + eng).toLowerCase()}">
       <div><div class="native" ${eng === "Arabic" ? 'dir="rtl"' : ""}>${nat}</div><div class="en">${en}</div></div>
       <div class="acts">
-        <a class="btn primary don" href="https://www.paypal.com/ncp/payment/TCLG4RCJYHN9Q" target="_blank" rel="noopener" aria-label="Faire un don : PayPal, Apple Pay ou carte">Faire un don</a>
         <a class="btn dark dl" id="dl-${i}" href="pdf/${file}" target="_blank" rel="noopener" data-file="${file}">Télécharger</a>
       </div>
       <div class="status" id="st-${i}" aria-live="polite"></div>
@@ -521,7 +511,7 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
   });
 
   // Each language opens its own PDF in Google Drive.
-  const DRIVE = "https://drive.google.com/drive/folders/1inCp-f_LT3HeFoUeBdf8M81gpOrvdKQt";
+  const DRIVE = "#books";
   const IDS = {"English": "1CPnGrU3H22RrWNFAn2utb0e0dbXNFPFO", "Francais": "1atFnUZTLp4-WrPcLUDxKq31ECErlG4JQ", "Thai": "1ZhCfy-pBRvlejQRn0a--PW5DvOEP5OzO", "Lao": "1F5CddKyc67X9cTbDPrOCEBtK7vruDuH7", "Espanol": "1XT27VOp4yK0b8ONtakuY_qk4EYG34_FP", "Portugues": "1HR_2epAqkZuhki8ZInSVDhE2zUCPKETN", "Deutsch": "1kbRPiQsdyPj46hQ83iBSc0Zsf5_x-lMA", "Italiano": "1cyTDymLf8a9o6iaYQj4swpSa_R2A3Ldh", "Bahasa_Indonesia": "1gLZBn32yLNLRKzIqKjvmJQwhSTDHic_7", "Bahasa_Melayu": "1ZPOaRQAtLWyB3n0YEBQR_mHRrD8Y0YpM", "Filipino": "1L3zgFSGkYFkejjKF-LrHpDD4-ZpUAxrq", "Tieng_Viet": "1q0WMAjpDycS-F1pFJ7pnKxm1YE8r4XF2", "Chinese": "1m8P6yMbYBQvGuNDAk3exYKMKSWsmzmvi", "Japanese": "1IiUBEzFs3emHBLsNZFG_vqH5cpP6je6S", "Korean": "12JyROGJV6zS--fMZkiYdMV11GnzhvCao", "Hindi": "1fyYGoq3rWALNDmN401WBguY3oBHJ-JFQ", "Russkiy": "1th92rCBRqHEzY5kJWP1LJ7Mjk4rVN4yt", "Arabic": "1DQIsAzXEClXvvFJQc1MMP8DeHVP9YmTb"};
   for (const a of grid.querySelectorAll("a.dl")) {
     const key = a.dataset.file.replace(/^Swoop_/, "").replace(/\.pdf$/, "");
@@ -530,13 +520,6 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
     a.textContent = "Télécharger";
   }
 }
-</script>
-<script>
-(()=>{const d=document.getElementById('give-dlg'),go=d.querySelector('.dl-now'),name=document.getElementById('give-book'),SEEDS=go.href;
-// The second book opens this pop-up: download anyway, or donate.
-const ask=(href,title)=>{go.href=href;name.textContent=title;d.showModal()};
-['seeds-dl','seeds-dl2'].forEach(id=>document.getElementById(id).addEventListener('click',()=>{try{ask(SEEDS,'Le pompier Matt et le grand sac de graines (en anglais)')}catch(e){location.href=SEEDS}}));
-d.addEventListener('click',e=>{if(e.target===d)d.close()});})();
 </script>
 <script>
 {
