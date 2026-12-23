@@ -193,7 +193,7 @@ footer .wrap{border-top:2px solid var(--line);padding-top:18px}
 @media(max-width:760px){.hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}.book{width:min(300px,78%)}}
 h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:break-word}.lang .acts .btn{font-size:14px}h1,h2,h3{hyphens:auto}
 </style>
-<style>.vid[hidden]{display:none}.vbox a.vlink{display:block;width:100%;height:100%;position:relative}.vbox a.vlink img{display:block;width:100%;height:100%;object-fit:cover}.vbox a.vlink::after{content:"";position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:#f47b20 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M9 6l9 6-9 6z%27 fill=%27%23fff%27/%3E%3C/svg%3E") center/38px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.35)}</style>
+<style>.vbox.wide{aspect-ratio:16/9}.vbox iframe{display:block;width:100%;height:100%;border:0}.vid[hidden]{display:none}.vbox a.vlink{display:block;width:100%;height:100%;position:relative}.vbox a.vlink img{display:block;width:100%;height:100%;object-fit:cover}.vbox a.vlink::after{content:"";position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:#f47b20 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M9 6l9 6-9 6z%27 fill=%27%23fff%27/%3E%3C/svg%3E") center/38px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.35)}</style>
 <style id="stampcss">
 .book{container-type:inline-size}
 .stamp{position:absolute;left:-5cqw;top:-6cqw;width:31cqw;height:31cqw;border-radius:50%;background:#f47b20;color:#1f1300;border:.9cqw solid #fff;box-shadow:0 2cqw 4cqw -1cqw rgba(0,0,0,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:1.6cqw;text-align:center;transform:rotate(-9deg);font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:700;line-height:1.15;z-index:2}
@@ -310,7 +310,8 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
       <span class="mkick">Die wahre Geschichte</span>
       <h2>Swoop &amp; Mogli</h2>
       <p>Die wahre Geschichte hinter dem Buch, gezeigt auf The Dodo. (Auf Englisch)</p>
-      <div class="vbox"><a class="vlink" href="https://fb.watch/cf4X5K9FrT/" target="_blank" rel="noopener"><img src="swoop-poster.jpg" alt="Video: die echte Elster Swoop und der Kater Mogli" loading="lazy"></a></div>
+      <div class="vbox wide"><iframe src="https://www.youtube-nocookie.com/embed/OAK0n13uF3Y?rel=0&amp;playsinline=1" title="Video: die echte Elster Swoop und der Kater Mogli" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+      <a class="go" href="https://youtu.be/OAK0n13uF3Y" target="_blank" rel="noopener">The Dodo · YouTube →</a>
     </figure>
     <figure class="vid" id="full-story" hidden>
       <span class="mkick">Meine Reise</span>
@@ -322,7 +323,7 @@ h1,h2,h3{line-height:1.12}.btn{text-align:center}h1,h2,h3,.btn{overflow-wrap:bre
       <span class="mkick">Letzte Reise abgeschlossen</span>
       <h2>Laos</h2>
       <p>Mit dem Motorrad durch Laos, um Kindern das Buch in ihrer eigenen Sprache zu schenken.</p>
-      <div class="vbox"><a class="vlink" href="https://www.instagram.com/reel/DhCo5YrAkUD/" target="_blank" rel="noopener"><img src="laos-poster.jpg" alt="Video: Matts Reise durch Laos" loading="lazy"></a></div>
+      <div class="vbox"><video data-plain controls muted playsinline preload="none" poster="laos-poster.jpg" src="laos.mp4" aria-label="Video: Matts Reise durch Laos"></video></div>
       <a class="go" href="https://www.instagram.com/reel/DhCo5YrAkUD/" target="_blank" rel="noopener">Auf Instagram ansehen →</a>
     </figure>
   </div>
@@ -541,7 +542,7 @@ d.addEventListener('click',e=>{if(e.target===d)d.close()});})();
 <script>
 {
   const ON = "Ton an", OFF = "Ton einschalten";
-  const vs = [...document.querySelectorAll(".vbox video")];
+  const vs = [...document.querySelectorAll(".vbox video:not([data-plain])")];
   const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const seen = new IntersectionObserver((es) => {
     for (const e of es) {
