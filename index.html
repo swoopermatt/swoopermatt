@@ -1,8 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Story of Swoop – Free Children&#39;s Picture Book in 19 Languages</title>
 <meta name="description" content="The Story of Swoop is the true story of a New Zealand volunteer firefighter, a rescued magpie and a cat. A #1 bestselling picture book, free to download in 19 languages.">
 <meta property="og:title" content="The Story of Swoop – Free Children's Picture Book in 19 Languages">
@@ -28,528 +25,89 @@
 <meta property="og:site_name" content="The Story of Swoop by Matt Owens">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Book", "name": "The Story of Swoop", "alternateName": "The Story of Swoop", "url": "https://swoopermatt.com/", "author": {"@type": "Person", "name": "Matt Owens", "sameAs": ["https://www.instagram.com/swoopermatt", "https://www.tiktok.com/@mattowensnz"], "url": "https://swoopermatt.com/"}, "illustrator": {"@type": "Person", "name": "Emma Gustafson"}, "bookFormat": "https://schema.org/EBook", "genre": ["Children's picture book", "True animal rescue story"], "about": ["Magpie", "Cat", "Animal rescue", "Friendship", "New Zealand"], "inLanguage": ["en", "fr", "th", "lo", "es", "pt", "de", "it", "id", "ms", "fil", "vi", "zh", "ja", "ko", "hi", "ru", "ar"], "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://swoopermatt.com/"}, "workExample": {"@type": "Book", "name": "The Story of Swoop", "isbn": "9781775437642", "bookFormat": "https://schema.org/Paperback", "inLanguage": "en", "datePublished": "2022"}}</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23173b38%27/%3E%3Ctext x=%2732%27 y=%2747%27 font-family=%27Arial,sans-serif%27 font-weight=%27700%27 font-size=%2742%27 text-anchor=%27middle%27 fill=%27%23f47b20%27%3ES%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f47b20">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Nunito:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="site.css"></head><body>
+<style>.truth{margin:0;max-width:none;background:var(--swoop);color:#1c0e00;padding:13px max(5vw,20px) 11px;text-align:center;font-weight:700;line-height:1.4}.truth b{font:800 21px/1.2 var(--h);display:block}@media(min-width:860px){.truth b{display:inline;margin-right:8px}}</style>
+<p class="truth"><b>A true story. Not AI.</b> An authentic #1 bestselling children’s book, with pictures by illustrator Emma Gustafson.</p>
+<nav class="top" aria-label="Main"><a href="#top">Swoop</a><a class="l" href="#matt">Meet Matt</a><a class="l" href="#story">Videos</a><a class="l" href="#journey">The journey</a><a class="l" href="partner.html">For brands</a>
+<details class="lang"><summary aria-label="View this website in your language"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.500 12h19M12 2.500c3 3 4 6 4 9.500s-1 6.500-4 9.500c-3-3-4-6-4-9.500s1-6.500 4-9.500z"/></svg>EN</summary><div><a href="index.html" lang="en" aria-current=page>English</a><a href="th.html" lang="th">ไทย</a><a href="ja.html" lang="ja">日本語</a><a href="hi.html" lang="hi">हिन्दी</a><a href="ar.html" lang="ar">العربية</a><a href="fil.html" lang="fil">Filipino</a><a href="vi.html" lang="vi">Tiếng Việt</a><a href="de.html" lang="de">Deutsch</a><a href="fr.html" lang="fr">Français</a><a href="hu.html" lang="hu">Magyar</a></div></details>
+<a class="btn dark" href="#book">Free book</a></nav>
+
 <style>
-/* VOICE: warm, gentle, child-friendly; a gift, not a shop.
-   IDEA: the back cover of a picture book – teal sky, the book itself held up.
-   PICTURE: the real cover, tilted like a book on a table, with a soft shadow.
-   COLOUR and TYPE: cover teal field, deep green ink, Swoop-orange accent; Fredoka titles, Nunito body.
-   LAYOUT: hero band (cover + intro), language shelf grid, about/donate band, footer notice. */
-:root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0f2422);
-  --field:light-dark(#a7d8cb,#163a36);
-  --field2:light-dark(#d8efe8,#12302d);
-  --ink:light-dark(#173b38,#e7f4f0);
-  --soft:light-dark(#3f6360,#a9c9c2);
-  --card:light-dark(#ffffff,#1b3d39);
-  --line:light-dark(#cfe6df,#2a524c);
-  --orange:#f47b20;--orange-ink:#1f1300}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Fredoka,Nunito,system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
-a{color:inherit}
-.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.hero{background:var(--field)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,72px);align-items:center}
-.book{position:relative;justify-self:center;width:min(440px,100%)}
-.book img{display:block;width:100%;height:auto;border-radius:6px 14px 14px 6px;transform:rotate(-3deg);
-  box-shadow:0 2px 0 rgba(0,0,0,.08),0 24px 48px -12px rgba(10,40,36,.45);animation:float 6s ease-in-out infinite}
-.book::after{content:"";position:absolute;left:8%;right:8%;bottom:-22px;height:18px;border-radius:50%;background:rgba(10,40,36,.18);filter:blur(8px)}
-@keyframes float{50%{transform:rotate(-2deg) translateY(-6px)}}
-@media(prefers-reduced-motion:reduce){.book img{animation:none}}
-.hero h1{font-size:clamp(36px,5.4vw,52px);font-weight:700}
-.hero h1 span{color:var(--orange)}
-.lede{font-size:19px;max-width:34em;margin:16px 0 22px}
-.facts{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;padding:0;list-style:none}
-.facts li{background:var(--bg);border-radius:999px;padding:6px 14px;font-weight:700;font-size:15px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 20px;border-radius:999px;
-  font:700 16px/1.2 Nunito,system-ui,sans-serif;text-decoration:none;border:0;cursor:pointer}
-.btn.primary{background:var(--orange);color:var(--orange-ink)}
-.btn.dark{background:#173b38;color:#fff}
-:root[data-theme=dark] .btn.dark{background:#e7f4f0;color:#173b38}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .btn.dark{background:#e7f4f0;color:#173b38}}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px currentColor}
-.btn:focus-visible,input:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-.shelf-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}
-.shelf-head h2{font-size:clamp(30px,4vw,40px)}
-.shelf-head p{margin:6px 0 0;color:var(--soft)}
-.search{min-height:44px;font:16px Nunito,system-ui,sans-serif;padding:10px 16px;border-radius:999px;border:2px solid var(--line);
-  background:var(--card);color:var(--ink);width:min(320px,100%)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
-.lang{background:var(--card);border:2px solid var(--line);border-radius:18px;padding:16px 16px 14px;display:flex;flex-direction:column;gap:10px}
-.lang .native{font:600 24px/1.2 Fredoka,Nunito,system-ui,sans-serif}
-.lang .en{color:var(--soft);font-size:15px;margin-top:2px}
-.lang .acts{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
-.lang .acts .btn{flex:1 1 auto;min-height:44px;padding:8px 14px;font-size:15px}
-.lang .acts .btn{padding:8px 10px;text-align:center}.lang .acts .dl{flex:1.5 1 0}.lang .acts .don{flex:1 1 0}
-@media(max-width:760px){.top .big{width:100%}}
-.lang .status{font-size:13px;color:var(--soft);min-height:1em}
-.empty{display:none;padding:20px;color:var(--soft)}
-.shelf{background:var(--card);border:2px solid var(--line);border-radius:22px}
-.shelf summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;min-height:44px;border-radius:20px}
-.shelf summary::-webkit-details-marker{display:none}
-.shelf summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.sum-title{display:block;font:700 clamp(26px,3.4vw,36px)/1.1 Fredoka,Nunito,system-ui,sans-serif}
-.sum-sub{display:block;color:var(--soft);font-size:15px;margin-top:4px}
-.chev{flex:none;width:44px;height:44px;border-radius:50%;background:var(--orange);position:relative}
-.chev::after{content:"";position:absolute;left:50%;top:45%;width:12px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:translate(-50%,-50%) rotate(45deg);transition:transform .2s}
-.shelf[open] .chev::after{top:55%;transform:translate(-50%,-50%) rotate(-135deg)}
-@media(prefers-reduced-motion:reduce){.chev::after{transition:none}}
-.shelf-body{padding:0 22px 22px}
-.shelf-body .search{margin-bottom:16px}
-.chrys{background:var(--field2);border-radius:18px;padding:18px 20px;margin-top:22px;font-weight:700;font-size:18px}
-.about{background:var(--field2)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px)}
-.about h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:12px}
-.about p{max-width:38em;margin:0 0 14px}
-.next{display:flex;justify-content:center;margin-top:clamp(24px,4vw,44px)}
-.btn.big{min-height:56px;padding:14px 28px;font-size:18px;text-align:center}
-.wise{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:18px;padding-top:16px;border-top:2px solid var(--line)}
-.wise img{height:46px;width:auto;display:block}
-.wise strong{font-size:19px}
-.wise .or{color:var(--soft);font-weight:700}
-.give{background:var(--card);border-radius:22px;padding:24px;border:2px solid var(--line)}
-.give h3{font-size:26px;margin-bottom:8px}
-.give .url{font-size:13px;color:var(--soft);overflow-wrap:anywhere;margin-top:10px}
-.newbook{background:#f9e3b6;color:#3a2a12}
-.newbook .wrap{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(24px,5vw,64px);align-items:center}
-.newbook .tag{display:inline-block;background:var(--orange);color:#fff;border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;margin-bottom:12px}
-.newbook h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
-.newbook p{max-width:36em;margin:0 0 14px}
-.newbook .ai{font-size:14px;color:#6b5536}
-.newbook .art{justify-self:center;width:min(300px,80%);aspect-ratio:4/5;border-radius:6px 14px 14px 6px;background:linear-gradient(#f39a3d,#fdeab8 60%,#7fcf5c 60%,#3f9c45);box-shadow:0 24px 48px -12px rgba(60,30,0,.4);transform:rotate(3deg);display:flex;flex-direction:column;justify-content:space-between;padding:22px;font-family:Fredoka,Nunito,sans-serif}
-.newbook .art b{font-size:clamp(30px,4vw,40px);line-height:.95;color:#f47c1c;text-shadow:0 3px 0 #a94808}
-.newbook .art span{color:#fff;font-weight:600;text-shadow:0 1px 3px rgba(0,0,0,.5)}
-@media(max-width:760px){.newbook .wrap{grid-template-columns:minmax(0,1fr)}}
-.newbook .btn.ghost{color:#3a2a12}
-.cover-btn{justify-self:center;width:min(320px,82%);padding:0;border:0;background:none;cursor:pointer;transform:rotate(3deg)}
-.cover-btn img{display:block;width:100%;height:auto;border-radius:6px 14px 14px 6px;box-shadow:0 24px 48px -12px rgba(60,30,0,.4)}
-.cover-btn:focus-visible{outline:3px solid var(--orange);outline-offset:6px}
-#give-dlg{width:min(460px,calc(100vw - 32px));border:0;border-radius:22px;padding:22px 24px 24px;background:var(--card);color:var(--ink)}
-#give-dlg::backdrop{background:rgba(10,40,36,.55)}
-#give-dlg h3{font-size:26px;margin:0 0 8px}
-#give-dlg p{margin:0 0 16px}
-#give-dlg .full{display:flex;width:100%}
-#give-dlg .pick{margin:0 0 12px}
-#give-dlg #give-pay{margin-top:12px}
-.dbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 20px;background:var(--field2);border-radius:18px;padding:16px 18px;margin-bottom:16px}
-.dbar p{margin:0;flex:1 1 240px;font-weight:700;font-size:18px;line-height:1.4}
-#give-dlg .give-wise{margin-top:16px;padding-top:0;border-top:0}
-#give-dlg .x-row{display:flex;justify-content:flex-end;margin:-8px -10px 0 0}
-#give-dlg .x{width:44px;height:44px;border:0;background:none;color:var(--soft);font-size:30px;cursor:pointer;border-radius:50%}
-.pitch{background:#15181d;color:#f6f3ec}
-.pitch .wrap{max-width:980px}
-.pitch .kick{display:inline-block;background:var(--orange);color:#fff;border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;margin-bottom:14px}
-.pitch h2{font-size:clamp(32px,5vw,52px);margin-bottom:14px}
-.pitch h2 span{color:#e3a72f}
-.pitch h3{font-size:clamp(24px,3vw,30px);margin:clamp(36px,5vw,56px) 0 12px;color:#e3a72f}
-.pitch p{max-width:40em;margin:0 0 14px;color:#dfe2e6}
-.pitch .big-lede{font-size:clamp(19px,2.2vw,22px);color:#f6f3ec}
-.pstats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:8px}
-.pstat{background:#22262d;border-radius:18px;padding:18px}
-.pstat b{display:block;font:700 clamp(32px,4vw,42px)/1 Fredoka,Nunito,sans-serif;color:#e3a72f;margin-bottom:6px}
-.pstat span{font-size:15px;color:#c9cdd3}
-.plist{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:10px}
-.plist li{background:#22262d;border-radius:14px;padding:14px 16px 14px 44px;position:relative;color:#dfe2e6}
-.plist li::before{content:"";position:absolute;left:18px;top:21px;width:10px;height:10px;border-radius:50%;background:var(--orange)}
-.plist li b{color:#f6f3ec}
-.launch{background:linear-gradient(135deg,#f47b20,#e3a72f);color:#1a1205;border-radius:22px;padding:clamp(20px,3vw,32px);margin-top:clamp(36px,5vw,56px)}
-.launch h3{color:#1a1205;margin:0 0 10px}
-.launch p{color:#2a1c06}
-.pitch .btn.ghost{color:#f6f3ec}
-.pitch .row{margin-top:16px}
-.pitch .thanks{margin-top:clamp(36px,5vw,56px);font:600 clamp(20px,2.6vw,26px)/1.35 Fredoka,Nunito,sans-serif;color:#f6f3ec;max-width:30em}
-.tip{background:var(--bg);border-left:6px solid var(--orange);border-radius:14px;padding:14px 16px;margin:20px 0 0;max-width:34em;font-size:16px}
-.tip b{display:block;font-family:Fredoka,Nunito,system-ui,sans-serif;font-size:18px;margin-bottom:4px}
-.tip a{font-weight:700;color:var(--orange)}
-.mission{background:#123b2f;color:#f3f7f2}
-.mission .wrap{max-width:980px}
-.mcard{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3vw,32px);align-items:center;text-decoration:none;color:inherit;background:linear-gradient(135deg,#1d5a45,#0f2e25);border-radius:24px;padding:clamp(20px,3.5vw,36px);box-shadow:0 20px 40px -18px rgba(0,0,0,.6)}
-.mcard:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
-.mplay{width:clamp(76px,12vw,110px);aspect-ratio:1;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(244,123,32,.25);animation:pulse 2.4s ease-in-out infinite}
-.mplay::after{content:"";margin-left:8%;border-style:solid;border-width:18px 0 18px 30px;border-color:transparent transparent transparent #fff}
-@keyframes pulse{50%{box-shadow:0 0 0 18px rgba(244,123,32,.08)}}
-@media(prefers-reduced-motion:reduce){.mplay{animation:none}}
-.mkick{display:inline-block;background:#e3a72f;color:#1a1205;border-radius:999px;padding:4px 14px;font-weight:700;font-size:14px;margin-bottom:10px}
-.mcard h2{font-size:clamp(30px,4.6vw,48px);margin-bottom:8px}
-.mcard p{margin:0;color:#cfe3da}
-.mcard .go{display:inline-block;margin-top:12px;font-weight:700;color:#ffb27a}
-.vids{display:grid;gap:clamp(40px,7vw,72px);justify-items:center;text-align:center}
-.vid{margin:0;width:min(380px,100%)}
-.vid h2{font-size:clamp(30px,4.6vw,46px);margin-bottom:6px}
-.vid p{margin:0 auto 16px;color:#cfe3da;max-width:26em}
-.vbox{position:relative;border-radius:22px;overflow:hidden;background:#000;aspect-ratio:9/16;box-shadow:0 24px 48px -16px rgba(0,0,0,.7)}
-.vbox video{display:block;width:100%;height:100%;object-fit:cover}
-.snd{position:absolute;left:12px;top:12px;display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:8px 14px;border:0;border-radius:999px;background:var(--orange);color:#fff;font:700 15px/1.2 Nunito,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.35)}
-.snd svg{width:20px;height:20px}
-.snd.on{background:rgba(0,0,0,.55)}
-.snd:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.vid .go{display:inline-block;margin-top:14px;font-weight:700;color:#ffb27a}
-footer{padding:28px max(5vw,16px) 40px;font-size:14px;color:var(--soft)}
-footer .wrap{border-top:2px solid var(--line);padding-top:18px}
-@media(max-width:760px){.hero .wrap,.about .wrap{grid-template-columns:minmax(0,1fr)}.book{width:min(300px,78%)}}
+.hero{position:relative;overflow:clip;background:var(--bush);color:#fff}
+.art{position:relative}.art>img{width:100%;-webkit-mask:linear-gradient(#000 84%,#0000);mask:linear-gradient(#000 84%,#0000)}
+.hero::before{content:"";position:absolute;inset:0 0 auto;height:60vw;background:var(--sky)}
+.stamp{position:absolute;left:3%;top:3%;width:clamp(84px,23%,128px);aspect-ratio:1;border-radius:50%;background:var(--swoop);color:#1c0e00;display:grid;place-content:center;text-align:center;font:800 clamp(11px,3vw,14px)/1.12 var(--h);transform:rotate(-9deg);box-shadow:0 0 0 4px var(--bush),0 0 0 6px var(--swoop)}.stamp b{font-size:2.3em;line-height:.95}
+.say{position:relative;padding:4px max(5vw,20px) 56px}.say h1{font-size:clamp(36px,5.2vw,64px)}.say p{font-size:19px;color:#dfe9dc}.say .pub{font-size:15px;color:#b9cbb9}
+@media(min-width:860px){.hero{display:grid;grid-template-columns:1fr minmax(0,min(54vw,820px));align-items:center;background:var(--bush) url(sky.jpg) center/cover}.hero::before{height:auto;inset:0;background:linear-gradient(90deg,#14231af7 30%,#14231a00 78%)}.art{order:2}.art>img{-webkit-mask:linear-gradient(90deg,#0000,#000 22%);mask:linear-gradient(90deg,#0000,#000 22%)}.say{padding:48px 0 48px max(5vw,20px)}.stamp{left:auto;right:4%;top:auto;bottom:24%}}
 </style>
-<style>.seen ul{align-items:start}.seen li small{display:block;margin-top:5px;font:700 14px/1.3 Nunito,system-ui,sans-serif;color:#f9e3b6}.about.solo .wrap{grid-template-columns:minmax(0,760px)}#give .wrap{justify-content:center}.truth{background:#f47b20;color:#1f1300;padding:16px max(5vw,16px);font-size:17px;line-height:1.45;text-align:center}.truth b{display:block;font:700 24px/1.2 Fredoka,Nunito,system-ui,sans-serif;margin-bottom:4px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair img{display:block;width:100%;height:auto;aspect-ratio:3/4.2;object-fit:cover;border-radius:18px}@media(min-width:861px){#matt .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}}.btn.soon{cursor:default}.vbox.wide{aspect-ratio:16/9}.vbox iframe{display:block;width:100%;height:100%;border:0}.vid[hidden]{display:none}.vbox a.vlink{display:block;width:100%;height:100%;position:relative}.vbox a.vlink img{display:block;width:100%;height:100%;object-fit:cover}.vbox a.vlink::after{content:"";position:absolute;inset:0;margin:auto;width:72px;height:72px;border-radius:50%;background:#f47b20 url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Cpath d=%27M9 6l9 6-9 6z%27 fill=%27%23fff%27/%3E%3C/svg%3E") center/38px no-repeat;box-shadow:0 4px 18px rgba(0,0,0,.35)}</style>
-<style id="stampcss">
-.book{container-type:inline-size}
-.stamp{position:absolute;left:-5cqw;top:-6cqw;width:31cqw;height:31cqw;border-radius:50%;background:#f47b20;color:#1f1300;border:.9cqw solid #fff;box-shadow:0 2cqw 4cqw -1cqw rgba(0,0,0,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;padding-bottom:1.6cqw;text-align:center;transform:rotate(-9deg);font-family:Fredoka,Nunito,system-ui,sans-serif;font-weight:700;line-height:1.15;z-index:2}
-.stamp b{font-size:8.4cqw;line-height:1;font-weight:700}
-.stamp b.w{font-size:6.2cqw;line-height:1.2}
-.stamp span{font-size:3.9cqw;white-space:nowrap}
-.stamp span.s{font-size:3.3cqw}
-.stamp span:last-child{font-size:3.4cqw}
-.prevpub{margin:40px 0 0;text-align:center;font-weight:700;font-size:17px;color:var(--ink)}
-.book::after{bottom:auto;top:calc(100cqw*793/760 + 4px)}
-</style>
-<style>.sup{background:var(--field2);text-align:center;margin-top:28px}.sup h2{font-size:clamp(26px,4vw,38px);margin:0 0 8px}.sup p{margin:0 auto;max-width:34em}.sup ul{list-style:none;margin:22px auto;padding:0;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:760px}.sup li{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:9px 20px;font-weight:700;font-size:18px}.sup a{color:inherit;font-weight:700}</style>
-<style>.nc{display:block;margin-top:8px;font-size:15px}.pledge{margin:14px 0;padding:12px 16px;border-radius:14px;background:var(--field2);color:var(--ink);font-size:16px;line-height:1.5}</style>
-</head>
-<body>
+<header class="hero" id="top"><div class="art"><img src="cover.jpg" width="760" height="793" alt="Cover of The Story of Swoop: a magpie standing on a mossy log above misty green hills" fetchpriority="high"><div class="stamp"><b>#1</b>Bestseller<br>New Zealand</div></div>
+<div class="say"><h1>One rescued magpie.<br>One cat.<br>A true story.</h1><p>The Story of Swoop is free for every child, in 19 languages.</p><div class="row"><a class="btn" href="#book">Get the free book</a><a class="btn line" href="#story">Meet the real Swoop</a></div><p class="pub">Previously published by Scholastic</p></div></header>
+
 <style>
-.langbar{background:#173b38;color:#fff;padding:12px max(5vw,16px)}
-.langbar details{max-width:1240px;margin:0 auto}
-.langbar summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:8px 22px;border-radius:999px;background:#f47b20;color:#1f1300;font-weight:700;width:min(520px,100%);margin:0 auto}
-.langbar summary::-webkit-details-marker{display:none}
-.langbar summary svg{flex:none;width:28px;height:28px}
-.langbar .lt{display:block;font-size:19px;line-height:1.3}
-.langbar .ls{display:block;font-size:14px;line-height:1.4;font-weight:600}
-.langbar .car{flex:none;width:11px;height:11px;border:solid currentColor;border-width:0 3px 3px 0;transform:translateY(-3px) rotate(45deg)}
-.langbar details[open] .car{transform:translateY(3px) rotate(-135deg)}
-.langbar p{margin:14px 0 10px;text-align:center;font-size:16px}
-.langbar nav{margin-top:14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;padding-bottom:6px}
-.langbar nav a{display:flex;align-items:center;justify-content:center;min-height:52px;padding:8px 12px;border-radius:14px;background:#fff;color:#173b38;font-weight:700;font-size:18px;text-decoration:none}
-.langbar nav a[aria-current]{background:#a7d8cb}
-.langbar summary:focus-visible,.langbar a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.seen{background:var(--bush2);color:#fff;padding-block:26px}.seen ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:18px 14px}.seen li{font:800 18px/1.15 var(--h)}.seen a{text-decoration:none}.seen small{display:block;font:700 14px/1.3 var(--b);color:var(--dawn);margin-top:3px}.seen p{margin:0;color:#c5d6c5;font-size:15px}
+.seen details{margin-top:20px}.seen summary{font-size:16px;cursor:pointer;min-height:30px;color:var(--dawn)}.seen details p{line-height:2.1;max-width:none;color:#fff}
+.seen details a{text-decoration:underline;margin-right:16px;white-space:nowrap}
+@media(min-width:860px){.seen ul{grid-template-columns:repeat(6,auto);justify-content:space-between}}
 </style>
-<div class="langbar" id="site-language"><details><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c3 3 4 6 4 9.5s-1 6.500-4 9.500c-3-3-4-6-4-9.500s1-6.500 4-9.500z"/></svg><span><span class="lt">View this website in your language</span><span class="ls"><bdi>ไทย</bdi> · <bdi>日本語</bdi> · <bdi>हिन्दी</bdi> · <bdi>العربية</bdi> · <bdi>Filipino</bdi> · <bdi>Tiếng Việt</bdi> · <bdi>Deutsch</bdi> · <bdi>Français</bdi> · <bdi>Magyar</bdi></span></span><span class="car" aria-hidden="true"></span></summary><nav aria-label="View this website in your language"><a href="index.html" lang="en" hreflang="en" aria-current=page><bdi>English</bdi></a><a href="th.html" lang="th" hreflang="th"><bdi>ไทย</bdi></a><a href="ja.html" lang="ja" hreflang="ja"><bdi>日本語</bdi></a><a href="hi.html" lang="hi" hreflang="hi"><bdi>हिन्दी</bdi></a><a href="ar.html" lang="ar" hreflang="ar"><bdi>العربية</bdi></a><a href="fil.html" lang="fil" hreflang="fil"><bdi>Filipino</bdi></a><a href="vi.html" lang="vi" hreflang="vi"><bdi>Tiếng Việt</bdi></a><a href="de.html" lang="de" hreflang="de"><bdi>Deutsch</bdi></a><a href="fr.html" lang="fr" hreflang="fr"><bdi>Français</bdi></a><a href="hu.html" lang="hu" hreflang="hu"><bdi>Magyar</bdi></a></nav></details></div>
+<section class="band seen" id="press"><div class="in"><p>As seen on</p><ul><li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=K8_6_xmQdKs">TVNZ Breakfast</a></li><li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=V-K-RUFkFQM">TVNZ Seven Sharp</a></li><li><a target="_blank" rel="noopener" href="https://www.newshub.co.nz/home/new-zealand/2019/12/swoop-the-magpie-and-mowgli-the-cat-form-unique-friendship.amp.html">Newshub</a></li><li><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=nXbO_UiAMik">The AM Show</a></li><li><a target="_blank" rel="noopener" href="https://youtu.be/OAK0n13uF3Y">The Dodo</a><small>Over 50 million views</small></li><li>Whitcoulls Top 50</li></ul>
+<details><summary>More press, TV and radio</summary><p><a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=DCZonerd-A0">Studio 10 Australia</a> <a target="_blank" rel="noopener" href="https://www.facebook.com/LADbible/videos/rescued-magpie-becomes-best-friends-with-cat/831745890629762/">LADbible</a> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=lymQjNqR1t8">The Dodo 2019</a> <a target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=I19hPnhCVBw">Suzy Cato reads the book</a> <a target="_blank" rel="noopener" href="https://www.nowtolove.co.nz/lifestyle/pets/matt-owens-the-story-of-swoop-45430">NZ Woman’s Weekly</a> <a target="_blank" rel="noopener" href="https://www.1news.co.nz/2020/09/09/awhitus-bird-whispering-firefighter-to-start-writing-kids-books/">1News</a> <a target="_blank" rel="noopener" href="https://www.dailymail.co.uk/news/article-7824213/amp/Cat-magpie-unlikely-best-friends-injured-bird-rescued-kind-hearted-owner.html">Daily Mail</a> <a target="_blank" rel="noopener" href="https://i.stuff.co.nz/national/300492894/the-antidote-five-happy-things-to-read-about-today-january-10">Stuff</a> <a target="_blank" rel="noopener" href="https://www.upworthy.com/a-magpie-he-rescued-as-a-baby-formed-a-beautiful-bond-with-him-and-his-cat-too/">Upworthy</a> <a target="_blank" rel="noopener" href="https://www.powerofpositivity.com/magpie-orphan-bonds-with-man/?amp">Power of Positivity</a> <a target="_blank" rel="noopener" href="https://www.thehits.co.nz/shows/breakfast-with-jono-ben/jono-ben-the-podcast/full-ben-adopted-a-goose/">Jono and Ben, The Hits</a> <a target="_blank" rel="noopener" href="https://www.facebook.com/MoreFMBreakfastClub/videos/matt-owens-may-or-may-not-be-teaching-his-magpies-to-remove-beer-bottle-caps/335328655183027/">More FM</a></p></details></div></section>
+
+<style>.matt{background:var(--dawn)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}.pair img{width:100%;aspect-ratio:3/4.3;object-fit:cover;border-radius:22px}.pair img+img{margin-top:36px}</style>
+<section class="band matt" id="matt"><div class="in two"><div class="pair"><img src="matt-fire.jpg" id="im1" width="1000" height="1401" alt="Matt in his firefighter uniform beside a fire engine, holding The Story of Swoop"><img src="matt-swoop.jpg" id="im2" width="1000" height="1468" alt="Matt by the sea with the real Swoop on his hand, holding The Story of Swoop"></div><div><h2>Hi, I'm Matt</h2><p>I was a volunteer firefighter and medical first responder in New Zealand when I found Swoop, an injured baby magpie, at the side of the road. I took her home, and she became best friends with my cat Mogli. Their story became this book, a number-one children's bestseller in New Zealand.</p><p>Now I'm travelling the world and giving the book to children for free, in their own language.</p><div class="row"><a class="btn dark" target="_blank" rel="noopener" href="https://www.instagram.com/swoopermatt">Instagram @swoopermatt</a><a class="btn line" target="_blank" rel="noopener" href="https://youtube.com/channel/UC-8UD8sj20PeMRYqGESFXaQ">YouTube</a></div></div></div></section>
+
 <style>
-.pressbar{padding-top:0}.pressbar summary{background:#f9e3b6;color:#2a1c06}
-.pressbar h3{margin:20px 0 10px;font-size:19px;line-height:1.35;color:#f9e3b6}
-.pressbar nav{margin-top:0!important}
-.pressbar nav a{font-size:16px!important;line-height:1.3;text-align:center}
-.seen{background:#0f2b29;color:#fff;padding:20px max(5vw,16px) 22px}
-.seen p{margin:0 0 14px;text-align:center;font-size:16px;line-height:1.4;color:#f9e3b6;font-weight:700}
-.seen ul{list-style:none;margin:0 auto;padding:0;max-width:1240px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px 18px;align-items:center}
-.seen li{text-align:center;font:700 21px/1.15 Fredoka,Nunito,system-ui,sans-serif;color:#fff;text-wrap:balance}
-@media(max-width:900px){.seen ul{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:600px){.seen ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 14px}}
+.book{background:var(--sky)}.pick{background:#fff;border-radius:28px;padding:clamp(22px,4vw,40px);margin-top:28px}
+.now{display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;justify-content:space-between}.now b{display:block;font:800 clamp(34px,7vw,54px)/1.2 var(--h)}.now span{color:var(--soft)}
+.now .btn{flex:1 1 240px;max-width:420px}
+.more{margin-top:22px}.more summary{cursor:pointer;font-size:18px;min-height:44px;padding:13px 0 6px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}.chips button{font:700 16px/1.2 var(--b);min-height:46px;padding:10px 17px;border-radius:14px;border:0;background:#e9f4f1;color:var(--ink);cursor:pointer}.chips [aria-pressed=true]{background:var(--bush);color:#fff}
 </style>
-<div class="truth" id="true-story"><b>A true story. Not AI.</b> The Story of Swoop is an authentic #1 bestselling children’s book. The story is real, and the pictures were made by illustrator Emma Gustafson.</div>
-<div class="langbar pressbar" id="press"><details><summary><span class="lt">Press</span><span class="car" aria-hidden="true"></span></summary><h3>TV and video</h3><nav aria-label="TV and video"><a href="https://www.youtube.com/watch?v=K8_6_xmQdKs" target="_blank" rel="noopener"><bdi>TVNZ Breakfast 2022</bdi></a><a href="https://www.youtube.com/watch?v=V-K-RUFkFQM" target="_blank" rel="noopener"><bdi>TVNZ Seven Sharp</bdi></a><a href="https://www.youtube.com/watch?v=nXbO_UiAMik" target="_blank" rel="noopener"><bdi>The AM Show 2022</bdi></a><a href="https://fb.watch/cf4X5K9FrT/" target="_blank" rel="noopener"><bdi>The Dodo 2022</bdi></a><a href="https://www.youtube.com/watch?v=lymQjNqR1t8" target="_blank" rel="noopener"><bdi>The Dodo 2019</bdi></a><a href="https://www.youtube.com/watch?v=DCZonerd-A0" target="_blank" rel="noopener"><bdi>Studio 10 Australia</bdi></a><a href="https://www.facebook.com/LADbible/videos/rescued-magpie-becomes-best-friends-with-cat/831745890629762/" target="_blank" rel="noopener"><bdi>LADbible</bdi></a><a href="https://www.youtube.com/watch?v=I19hPnhCVBw" target="_blank" rel="noopener"><bdi>Suzy Cato reads The Story of Swoop</bdi></a></nav><h3>News and magazines</h3><nav aria-label="News and magazines"><a href="https://www.nowtolove.co.nz/lifestyle/pets/matt-owens-the-story-of-swoop-45430" target="_blank" rel="noopener"><bdi>NZ Woman’s Weekly</bdi></a><a href="https://www.1news.co.nz/2020/09/09/awhitus-bird-whispering-firefighter-to-start-writing-kids-books/" target="_blank" rel="noopener"><bdi>1News</bdi></a><a href="https://www.newshub.co.nz/home/new-zealand/2019/12/swoop-the-magpie-and-mowgli-the-cat-form-unique-friendship.amp.html" target="_blank" rel="noopener"><bdi>Newshub</bdi></a><a href="https://www.dailymail.co.uk/news/article-7824213/amp/Cat-magpie-unlikely-best-friends-injured-bird-rescued-kind-hearted-owner.html" target="_blank" rel="noopener"><bdi>Daily Mail</bdi></a><a href="https://i.stuff.co.nz/national/300492894/the-antidote-five-happy-things-to-read-about-today-january-10" target="_blank" rel="noopener"><bdi>Stuff</bdi></a><a href="https://www.upworthy.com/a-magpie-he-rescued-as-a-baby-formed-a-beautiful-bond-with-him-and-his-cat-too/" target="_blank" rel="noopener"><bdi>Upworthy</bdi></a><a href="https://www.powerofpositivity.com/magpie-orphan-bonds-with-man/?amp" target="_blank" rel="noopener"><bdi>Power of Positivity</bdi></a></nav><h3>Radio and podcasts</h3><nav aria-label="Radio and podcasts"><a href="https://www.thehits.co.nz/shows/breakfast-with-jono-ben/jono-ben-the-podcast/full-ben-adopted-a-goose/" target="_blank" rel="noopener"><bdi>Jono and Ben, The Hits</bdi></a><a href="https://www.facebook.com/MoreFMBreakfastClub/videos/matt-owens-may-or-may-not-be-teaching-his-magpies-to-remove-beer-bottle-caps/335328655183027/" target="_blank" rel="noopener"><bdi>More FM</bdi></a></nav><h3>Follow and support Matt</h3><nav aria-label="Follow and support Matt"><a href="https://youtube.com/channel/UC-8UD8sj20PeMRYqGESFXaQ" target="_blank" rel="noopener"><bdi>YouTube</bdi></a><a href="https://www.instagram.com/swoopermatt" target="_blank" rel="noopener"><bdi>Instagram</bdi></a><a href="https://vm.tiktok.com/ZSeJPrwtV/" target="_blank" rel="noopener"><bdi>TikTok</bdi></a><a href="https://www.facebook.com/swoopandmowgli" target="_blank" rel="noopener"><bdi>Facebook</bdi></a><a href="https://books.google.co.nz/books/about/The_Story_of_Swoop.html?id=_rHVzgEACAAJ&amp;redir_esc=y" target="_blank" rel="noopener"><bdi>Google Books</bdi></a><a href="https://v.cameo.com/z1rQktee7jb" target="_blank" rel="noopener"><bdi>Cameo</bdi></a></nav></details></div>
-<div class="seen" id="as-seen-on"><p>As seen on</p><ul><li><bdi>TVNZ Breakfast</bdi></li><li><bdi>TVNZ Seven Sharp</bdi></li><li><bdi>Newshub</bdi></li><li><bdi>The AM Show</bdi></li><li><bdi>The Dodo</bdi><small>Over 50 million views</small></li><li><bdi>Whitcoulls Top 50</bdi></li></ul></div>
+<section class="band book" id="book"><div class="in"><h2>Get the free book</h2><p>A picture book PDF in 19 languages, free for home and class.</p><div class="pick"><div class="now"><div aria-live="polite"><span id="hint">Your language</span><b id="nat">English</b></div><a class="btn" id="get" href="pdf/Swoop_English.pdf">Open the free book</a></div><details class="more" id="more"><summary>Choose another language</summary><div class="chips" id="chips"></div></details></div>
+<p><b>Teachers and parents:</b> For the best experience, show the children the <a href="#story">real-life video</a> first, so they can see that Swoop and Matt are real. Then read the book together.</p><p><b>Can you spot the butterfly chrysalis hidden in the pages?</b></p></div></section>
 
-<section class="band hero">
 <style>
-.hero{position:relative;overflow:clip}
-.fly{position:absolute;left:0;top:0;width:clamp(110px,15vw,190px);z-index:3;pointer-events:none;direction:ltr;will-change:transform;animation:swoopfly 18s linear .8s infinite both}
-.fly svg{display:block;width:100%;height:auto;overflow:visible}
-.fly .w{transform-origin:0 -4px;animation:flap .42s ease-in-out infinite alternate}
-.fly .w2{animation-delay:-.06s}
-@keyframes flap{from{transform:scaleY(1)}to{transform:scaleY(-.45)}}
-@keyframes swoopfly{
-0%{transform:translate(-220px,-60px) rotate(12deg)}
-8%{transform:translate(20vw,var(--m)) rotate(12deg)}
-14%{transform:translate(44vw,var(--d)) rotate(-3deg)}
-22%{transform:translate(76vw,var(--t)) rotate(-16deg)}
-27%{transform:translate(calc(100vw + 60px),-90px) rotate(-16deg)}
-27.01%,52%{transform:translate(calc(100vw + 60px),-60px) scaleX(-1) rotate(10deg)}
-62%{transform:translate(68vw,var(--m)) scaleX(-1) rotate(10deg)}
-70%{transform:translate(38vw,var(--d)) scaleX(-1) rotate(-3deg)}
-79%{transform:translate(8vw,var(--t)) scaleX(-1) rotate(-16deg)}
-84%{transform:translate(-220px,-90px) scaleX(-1) rotate(-14deg)}
-84.01%,100%{transform:translate(-220px,-300px)}}
-.fly{--t:-30px;--m:0px;--d:28px;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 2px #fff)}
-@media(min-width:761px){.fly{--t:-66px;--m:-52px;--d:-44px}}
-@media(prefers-reduced-motion:reduce){.fly{display:none}}
+.story{background:var(--bush);color:#fff}.yt{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:20px;background:#000}.play{position:relative;display:block;border-radius:26px;overflow:hidden}.play img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%}.play::after{content:"";position:absolute;left:50%;top:50%;width:84px;height:84px;margin:-42px;border-radius:50%;background:var(--swoop) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8.500 5.500l10 6.500-10 6.500z' fill='%231c0e00'/%3E%3C/svg%3E") center/46px no-repeat}
 </style>
-<div class="fly" id="flying-swoop" aria-hidden="true"><svg viewBox="-110 -110 220 220"><g class="w w2"><path d="M-8 -6Q-30 -70 -78 -92Q-66 -58 -70 -40Q-44 -18 14 0Z" fill="#3a3f45"/></g>
-<path d="M-98 14L-40 -4Q-10 -22 26 -18Q50 -30 68 -16Q74 -8 62 0Q40 24 -4 20Q-40 18 -92 30Z" fill="#17191c"/><path d="M-60 6Q-30 -14 22 -17Q6 -2 -34 8Z" fill="#fff"/><path d="M66 -17L98 -8L66 -3Z" fill="#aeb8bf"/><circle cx="56" cy="-13" r="3.4" fill="#b5532a"/><circle cx="57" cy="-14" r="1.300" fill="#fff"/>
-<g class="w w1"><path d="M22 -4Q2 -66 -46 -98Q-40 -66 -50 -44Q-30 -14 -14 2Z" fill="#17191c"/><path d="M10 -10Q-4 -48 -34 -70Q-32 -46 -36 -34Q-20 -12 -8 -4Z" fill="#fff"/></g></svg></div>
-  <div class="wrap">
-    <div class="book"><img src="cover.jpg" alt="Cover of The Story of Swoop: a magpie standing on a mossy log above misty green hills" width="760" height="793"><div class="stamp"><b>#1</b><span>Bestseller</span><span>New Zealand</span></div><p class="prevpub">Previously published by Scholastic</p></div>
-    <div>
-      <h1>The Story of <span>Swoop</span></h1>
-      <p class="lede">A true story about a volunteer firefighter, a rescued baby magpie and her best friend Mogli the cat. Free for every child, in their own language.</p>
-      <ul class="facts">
-        <li>19 languages</li><li>Free to download</li><li>Picture book PDF</li>
-      </ul>
-      <div class="row top">
-        <a class="btn dark big" href="#books">Get the free book</a>
-        <a class="btn primary big" href="#give">Donate: PayPal, Apple Pay or card</a>
-        <a class="btn ghost" href="https://youtu.be/PcZlaAKrTKM" target="_blank" rel="noopener">Watch the video</a>
-      </div>
-      <p class="tip"><b>Teachers and parents</b>For the best experience, show the children the <a href="#videos">real-life video</a> first, so they can see that Swoop and Matt are real. Then read the book together.</p>
-    </div>
-  </div>
-</section>
+<section class="band story" id="story"><div class="in two"><a class="play" href="https://youtu.be/OAK0n13uF3Y" id="play" aria-label="Video: the real Swoop the magpie and Mogli the cat"><img src="friends.jpg" width="540" height="610" alt="" loading="lazy"></a><div><h2>The real Swoop and Mogli</h2><p>The true story this book is based on, as featured on The Dodo.</p><div class="row"><a class="btn" target="_blank" rel="noopener" href="https://youtu.be/OAK0n13uF3Y">Watch the video</a></div></div></div></section>
 
-<section class="band about solo" id="matt">
-  <div class="wrap">
-    <div class="pair"><img src="matt-fire.jpg" width="800" height="1120" alt="Matt in his firefighter uniform beside a fire engine, holding The Story of Swoop" loading="lazy"><img src="matt-swoop.jpg" width="800" height="1174" alt="Matt by the sea with the real Swoop on his hand, holding The Story of Swoop" loading="lazy"></div>
-    <div>
-      <h2>Hi, I'm Matt</h2>
-      <p>I was a volunteer firefighter and medical first responder in New Zealand when I found Swoop, an injured baby magpie, at the side of the road. I took her home, and she became best friends with my cat Mogli. Their story became this book, a number-one children's bestseller in New Zealand.</p>
-      <p>Now I'm travelling the world and giving the book to children for free, in their own language.</p>
-      <div class="row">
-        <a class="btn ghost" href="https://youtu.be/PcZlaAKrTKM" target="_blank" rel="noopener">YouTube</a>
-        <a class="btn ghost" href="https://www.instagram.com/swoopermatt" target="_blank" rel="noopener">Instagram @swoopermatt</a>
-      </div>
-    </div>
-  </div>
-</section>
+<style>
+.ride{position:relative;color:#fff;overflow:clip;background:#6d3a2e;display:grid;align-items:end;min-height:min(84vh,640px)}.ride video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ride::after{content:"";position:absolute;inset:0;background:linear-gradient(#0000 25%,#1a0d08e8 78%)}.ride .band{position:relative;z-index:1;width:100%;padding-block:200px 48px}
+.stops{background:#1a0d08;color:#fff;padding-top:20px}.stops .in{display:grid;gap:30px}.stops h3{margin-top:4px}.stops span{color:var(--dawn);font-weight:800}.stops p{margin-top:8px;color:#eadfd8}
+@media(min-width:860px){.stops .in{grid-template-columns:repeat(3,1fr);gap:48px}}
+</style>
+<section id="journey"><div class="ride"><video id="ride" src="ride.mp4" poster="ride.jpg" muted loop playsinline autoplay aria-hidden="true"></video><div class="band"><div class="in"><h2>Riding the book to the children</h2><p>By motorbike, village by village. This is the road in Laos.</p></div></div></div>
+<div class="band stops"><div class="in"><div><span>Done</span><h3>Laos</h3><p>Riding through Laos and giving the book to children, in their own language. <a target="_blank" rel="noopener" href="https://www.instagram.com/reel/DhCo5YrAkUD/">Watch it on Instagram</a></p></div><div><span>Next visit</span><h3>Camillian Social Center, Chiang Rai</h3><p>This Christmas Eve, 24 December 2026, I’m scheduled to visit the children at Camillian Social Center in Chiang Rai, Thailand. I’ll read them The Story of Swoop, share some music and give them the book in Thai, free.</p></div><div><span>Next</span><h3>Your school?</h3><p>I visit schools and orphanages for free. <a target="_blank" rel="noopener" href="https://www.instagram.com/swoopermatt">Message me on Instagram</a> and tell me where you are.</p></div></div></div></section>
 
-<section class="band" id="share-qr">
-  <div class="wrap" style="display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px">
-    <h2 style="font-size:clamp(28px,4vw,42px)">Share Swoop with a friend</h2>
-    <p style="margin:0;max-width:32em;font-size:18px">Scan this code with a phone camera to open this website and get the free book.</p>
-    <img src="swoop-qr.png" alt="QR code that opens the Swoop website" width="280" height="280" style="display:block;width:min(280px,100%);height:auto;background:#fff;border:2px solid var(--line);border-radius:18px;image-rendering:pixelated">
-    <a href="https://swoopermatt.com" target="_blank" rel="noopener" dir="ltr" style="font-weight:700;font-size:18px">swoopermatt.com</a>
-  </div>
-</section>
+<style>.seeds{background:#fbd9a0}.seeds img{width:min(100%,460px);margin:auto;border-radius:10px;transform:rotate(2deg);box-shadow:0 24px 44px -14px #5a340099}.price{display:inline-block;font-size:44px;margin-top:22px}.seeds small{font-size:15px;color:#5d4a2a}@media(min-width:860px){.seeds img{order:2}}</style>
+<section class="band seeds" id="new-book"><div class="in two"><img src="seeds-cover.jpg" width="900" height="938" alt="Cover of Firefighter Matt and the Big Bag of Seeds: Matt on a motorbike throwing seeds" loading="lazy"><div><h2>Firefighter Matt and the Big Bag of Seeds</h2><p>Firefighter Matt rides the world by motorbike, horse, camel and giant kererū, throwing seeds wherever he goes. Everyone thinks he’s silly, until the hungry land is fed. A heart-warming story of kindness, hope and the power of one small seed.</p><div class="num price">US$5</div><p style="margin-top:4px"><b>On sale very soon</b></p><p><small>An illustrated book for ages 8–12. Illustrated with AI.</small></p></div></div></section>
 
-<section class="band" id="next-visit" style="background:#f9c98f;color:#2a1c06">
-  <div class="wrap">
-    <span class="mkick" style="background:#173b38;color:#fff">Next visit</span>
-    <h2 style="font-size:clamp(28px,4vw,42px);margin-bottom:12px">Camillian Social Center, Chiang Rai</h2>
-    <p style="margin:0;max-width:40em;font-size:19px">This Christmas Eve, 24 December 2026, I’m scheduled to visit the children at Camillian Social Center in Chiang Rai, Thailand. I’ll read them The Story of Swoop, share some music and give them the book in Thai, free.</p>
-  </div>
-</section>
+<style>
+.give{background:var(--swoop);color:#1c0e00}.give .two{align-items:start}.twenty{font-size:clamp(110px,24vw,210px);line-height:.8;letter-spacing:-.04em}.give .btn.dark{width:100%;max-width:440px}.wise{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin-top:18px;font-weight:800}.wise img{height:44px;width:auto}
+</style>
+<section class="band give" id="give"><div class="in two"><div><h2>Help keep the book free</h2><p>Your donation helps support me while I travel the world, giving this book away in person to children in need. Thank you from the bottom of my heart!</p><div class="row"><a class="btn dark" target="_blank" rel="noopener" href="https://www.paypal.com/ncp/payment/TCLG4RCJYHN9Q">Donate: PayPal, Apple Pay or card</a></div><div class="wise">Or send with <img src="wise.png" width="506" height="213" alt="Wise"> <bdi>@matthewraymondo</bdi></div></div>
+<div><div class="num twenty">20%</div><p><b>of every cash donation goes to a school, orphanage or village each month.</b> The rest helps with my travel, transport and accommodation, so I can keep giving books to children for free.</p><p>I’m not a registered charity. I’m one person doing this because I believe in it. Your gift supports me directly and isn’t tax-deductible.</p></div></div></section>
 
-<section class="band mission" id="videos">
-  <div class="wrap vids">
-    <figure class="vid">
-      <span class="mkick">The real-life story</span>
-      <h2>Swoop &amp; Mogli</h2>
-      <p>The true story this book is based on, as featured on The Dodo.</p>
-      <div class="vbox wide"><iframe src="https://www.youtube-nocookie.com/embed/OAK0n13uF3Y?rel=0&amp;playsinline=1" title="Video: the real Swoop the magpie and Mogli the cat" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-      <a class="go" href="https://youtu.be/OAK0n13uF3Y" target="_blank" rel="noopener">The Dodo · YouTube →</a>
-    </figure>
-    <figure class="vid" id="full-story" hidden>
-      <span class="mkick">My journey</span>
-      <h2>The full story</h2>
-      <p>From one rescued bird to giving books to children. In English and Thai.</p>
-      <div class="vbox"><a class="vlink" href="https://youtu.be/PcZlaAKrTKM" target="_blank" rel="noopener"><img src="story-poster.jpg" alt="Video: the full story of Swoop and giving the book away" loading="lazy"></a></div>
-    </figure>
-    <figure class="vid" id="laos">
-      <span class="mkick">Recent mission completed</span>
-      <h2>Laos</h2>
-      <p>Riding through Laos and giving the book to children, in their own language.</p>
-      <div class="vbox"><a class="vlink" href="https://www.instagram.com/reel/DhCo5YrAkUD/" target="_blank" rel="noopener"><img src="laos-poster.jpg" alt="Video: Matt's mission in Laos" loading="lazy"></a></div>
-      <a class="go" href="https://www.instagram.com/reel/DhCo5YrAkUD/" target="_blank" rel="noopener">Watch it on Instagram →</a>
-    </figure>
-  </div>
-</section>
+<style>.sup{background:var(--leaf);text-align:center}.sup p{margin-inline:auto}.sup .names{font:800 clamp(21px,3.4vw,32px)/1.5 var(--h);max-width:24em;text-wrap:balance}.names span{white-space:nowrap}
+.brands{background:var(--bush2);color:#fff}.brands dl{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:0}.brands dt{font-size:clamp(40px,8vw,68px);color:var(--dawn)}.brands dd{margin:0}</style>
+<section class="band sup" id="supporters"><div class="in"><h2>Contributors and Supporters</h2><p>Thank you. You help put free books in children’s hands.</p><p class="names" id="names"></p><p><a target="_blank" rel="noopener" href="https://www.instagram.com/swoopermatt">Have you donated or helped? Message me on Instagram and I’ll add your name.</a></p></div></section>
+<section class="band brands" id="brands"><div class="in two"><div><h2>Ride with me</h2><p>I’m looking for brands who’d like to come along: motorbikes, gear, travel, stays and printing.</p><div class="row"><a class="btn" href="partner.html">See the partner page</a></div></div><dl><div><dt class="num">110K</dt><dd>Instagram followers</dd></div><div><dt class="num">50K</dt><dd>TikTok followers</dd></div><div><dt class="num"><bdi>50M+</bdi></dt><dd>views on The Dodo</dd></div><div><dt class="num">#1</dt><dd>children’s bestseller in New Zealand</dd></div></dl></div></section>
 
-<section class="band" id="books">
-  <div class="wrap">
-    <details class="shelf" id="shelf">
-      <summary>
-        <span><span class="sum-title">Pick your language</span>
-        <span class="sum-sub">19 languages · free PDF · find your language, then download</span></span>
-        <span class="chev" aria-hidden="true"></span>
-      </summary>
-      <div class="shelf-body">
-        <input class="search" id="q" type="search" placeholder="Search languages…" aria-label="Search languages">
-        <div class="grid" id="grid"></div>
-        <p class="empty" id="empty">No language matches that search.</p>
-      </div>
-    </details>
-    <p class="tip" style="max-width:none"><b>Tip for teachers and parents</b>Watch the <a href="#videos">real-life video</a> with the children first, then read the book.</p>
-    <p class="chrys">Can you spot the butterfly chrysalis hidden in the pages?</p>
-  </div>
-</section>
+<footer class="band"><div class="in"><div class="two"><div><h3>Share Swoop with a friend</h3><p>swoopermatt.com</p><div class="row"><button class="btn" id="share" type="button">Share this website</button></div></div><img src="swoop-qr.png" width="1110" height="1110" alt="QR code that opens the Swoop website" style="width:132px;border-radius:14px" loading="lazy"></div>
+<details><summary>The Story of Swoop in your language</summary><p>The Story of Swoop is a free children's picture book and a true animal rescue story from New Zealand. Volunteer firefighter Matt Owens rescued a baby magpie, and his cat Mogli became her best friend. It was a #1 children's bestseller in New Zealand. Download the PDF free in 19 languages, to read at home or in class.</p><p lang="en"><b>English:</b> A free children's picture book about a rescued magpie and her best friend, a cat. A true story from New Zealand. Free PDF download.</p><p lang="fr"><b>Français:</b> Un livre illustré gratuit pour enfants : l'histoire vraie d'une pie sauvée et d'un chat. Téléchargement gratuit en PDF.</p><p lang="th"><b>ไทย:</b> หนังสือภาพเด็กฟรี เรื่องจริงของนกแม็กพายที่ได้รับการช่วยชีวิตและแมว ดาวน์โหลด PDF ฟรี</p><p lang="lo"><b>ລາວ:</b> ປຶ້ມນິທານຮູບພາບສຳລັບເດັກ ຟຣີ: ເລື່ອງຈິງຂອງນົກທີ່ໄດ້ຮັບການຊ່ວຍເຫຼືອ ແລະ ແມວ. ດາວໂຫຼດ PDF ຟຣີ.</p><p lang="es"><b>Español:</b> Un libro ilustrado infantil gratuito: la historia real de una urraca rescatada y un gato. Descarga gratis en PDF.</p><p lang="pt"><b>Português:</b> Um livro ilustrado infantil gratuito: a história verdadeira de uma pega resgatada e de um gato. Download grátis em PDF.</p><p lang="de"><b>Deutsch:</b> Ein kostenloses Bilderbuch für Kinder: die wahre Geschichte einer geretteten Elster und einer Katze. Kostenloser PDF-Download.</p><p lang="it"><b>Italiano:</b> Un libro illustrato gratuito per bambini: la storia vera di una gazza salvata e di un gatto. Scarica gratis il PDF.</p><p lang="id"><b>Bahasa Indonesia:</b> Buku cerita bergambar anak gratis: kisah nyata seekor burung yang diselamatkan dan seekor kucing. Unduh PDF gratis.</p><p lang="ms"><b>Bahasa Melayu:</b> Buku cerita bergambar kanak-kanak percuma: kisah benar seekor burung yang diselamatkan dan seekor kucing. Muat turun PDF percuma.</p><p lang="fil"><b>Filipino:</b> Libreng picture book pambata: ang totoong kuwento ng isang ibong nailigtas at ng isang pusa. Libreng i-download ang PDF.</p><p lang="vi"><b>Tiếng Việt:</b> Sách tranh thiếu nhi miễn phí: câu chuyện có thật về một chú chim ác là được cứu và một chú mèo. Tải PDF miễn phí.</p><p lang="zh"><b>中文:</b> 免费儿童绘本：一只获救的喜鹊和一只猫的真实故事。免费下载PDF。</p><p lang="ja"><b>日本語:</b> 無料の子ども向け絵本：助けられたカササギと、ねこの本当のお話。PDFを無料でダウンロード。</p><p lang="ko"><b>한국어:</b> 무료 어린이 그림책: 구조된 까치와 고양이의 실제 이야기. PDF 무료 다운로드.</p><p lang="hi"><b>हिन्दी:</b> बच्चों के लिए मुफ़्त चित्र पुस्तक: बचाई गई एक मैगपाई चिड़िया और एक बिल्ली की सच्ची कहानी। PDF मुफ़्त डाउनलोड करें।</p><p lang="ru"><b>Русский:</b> Бесплатная детская книжка с картинками: правдивая история спасённой сороки и кота. Скачайте PDF бесплатно.</p><p lang="ar" dir="rtl"><b>العربية:</b> كتاب مصوّر مجاني للأطفال: القصة الحقيقية لطائر عقعق تم إنقاذه وقط. حمّل ملف PDF مجانًا.</p></details><details><summary>Privacy and terms</summary><p><b>Privacy:</b> this page doesn’t ask for your details and uses no tracking or advertising. Its fonts load from Google Fonts, and The Dodo’s video plays from YouTube, which has its own privacy policy. If you donate, PayPal or Wise handles the payment under its own privacy policy, and the books open in Google Drive. <b>Terms:</b> The Story of Swoop is free for personal, family and classroom use. Please don’t sell the books or use them commercially. Questions? Message @swoopermatt on Instagram.</p></details>
+<p>© Matt Owens. All rights reserved. The Story of Swoop is free. These books may not be sold or used commercially, or for any personal gain. The Story of Swoop illustrations by Emma Gustafson. Firefighter Matt and the Bag of Seeds illustrated with AI.</p></div></footer>
 
-<section class="band newbook" id="new-book">
-  <div class="wrap">
-    <div>
-      <span class="tag">New book · Ages 8–12</span>
-      <h2>Firefighter Matt and the Big Bag of Seeds</h2>
-      <p>Firefighter Matt rides the world by motorbike, horse, camel and giant kererū, throwing seeds wherever he goes. Everyone thinks he’s silly, until the hungry land is fed. A heart-warming story of kindness, hope and the power of one small seed.</p>
-      <div class="row">
-        <span class="btn primary big soon" id="seeds-buy">US$5 · On sale very soon</span>
-      </div>
-      <p class="ai" style="margin-top:14px">An illustrated book for ages 8–12. Illustrated with AI.</p>
-    </div>
-    <span class="cover-btn" style="cursor:default"><img src="seeds-cover.jpg" alt="Cover of Firefighter Matt and the Big Bag of Seeds: Matt on a motorbike throwing seeds" width="900" height="938"></span>
-  </div>
-</section>
-
-<section class="band about solo" id="give">
-  <div class="wrap">
-    <div class="give">
-      <h3>Help keep the book free</h3>
-      <p>Your donation helps support me while I travel the world, giving this book away in person to children in need. Thank you from the bottom of my heart!</p>
-      <p class="pledge"><b>20% of every cash donation goes to a school, orphanage or village each month.</b> The rest helps with my travel, transport and accommodation, so I can keep giving books to children for free.<span class="nc">I’m not a registered charity. I’m one person doing this because I believe in it. Your gift supports me directly and isn’t tax-deductible.</span></p>
-      <a class="btn primary big" href="https://www.paypal.com/ncp/payment/TCLG4RCJYHN9Q" target="_blank" rel="noopener">Donate: PayPal, Apple Pay or card</a>
-      <div class="wise"><span class="or">Or send with</span><img src="wise.png" alt="Wise" width="506" height="213"><strong>@matthewraymondo</strong></div>
-    </div>
-  </div>
-  <div class="wrap next"><a class="btn primary big" href="#books">Choose your language and download the free book</a></div>
-</section>
-
-<section class="band pitch" id="partner">
-  <div class="wrap">
-    <span class="kick">Partnership proposal</span>
-    <h2>Ride for <span>Swoop</span>: partner with me</h2>
-    <p class="big-lede">I'm a former volunteer firefighter and medical first responder from New Zealand travelling the world to give my #1 bestselling children's book away free, to thousands of children, in their own language. I'm looking for brands who'd like to come along for the ride.</p>
-
-    <h3>The story</h3>
-    <p>For six years I was a volunteer firefighter and medical first responder in New Zealand. One day I found Swoop, an injured baby magpie, at the side of the road. I raised her, she became best friends with my cat Mogli, and their true story became <i>The Story of Swoop</i>, a number-one children's bestseller in New Zealand that Scholastic took into schools across New Zealand and Australasia.</p>
-    <p>I bought the rights back from the publisher so I could give the book away. It's now free to download in 19 languages, and I'm taking it to schools and children in person, country by country, filming the whole journey.</p>
-
-    <h3>The audience I bring</h3>
-    <div class="pstats">
-      <div class="pstat"><b>110K</b><span>Instagram followers, mostly animal lovers who found me through The Dodo</span></div>
-      <div class="pstat"><b>50K</b><span>TikTok followers</span></div>
-      <div class="pstat"><b>2</b><span>features on The Dodo, the world's biggest animal channel</span></div>
-      <div class="pstat"><b>#1</b><span>children's bestseller in New Zealand, and in the Whitcoulls Top 50</span></div>
-    </div>
-    <p style="margin-top:14px">A warm, family-friendly audience that trusts the story, and buys gear, vehicles, tech and travel.</p>
-
-    <h3>Chapter one is already done: Laos</h3>
-    <p>I've already ridden through Laos and filmed all of it. The book now exists in Lao too, so children there can read it free in their own language. It shows exactly what a partnership looks like on the road: real roads, real kids, real footage.</p>
-    <div class="row">
-      <a class="btn primary" href="https://youtu.be/oo4KjJrAkZw" target="_blank" rel="noopener">Watch my first ride through Laos</a>
-      <a class="btn ghost" href="https://youtu.be/PcZlaAKrTKM" target="_blank" rel="noopener">Full Laos episode</a>
-      <a class="btn ghost" href="https://www.instagram.com/reel/DgtsWnWAEap/" target="_blank" rel="noopener">Laos reel on Instagram</a>
-    </div>
-
-    <div class="launch">
-      <h3>A rare opportunity: a channel launching from day one</h3>
-      <p>I'm launching my YouTube channel from scratch right now, and promoting every episode to my 160K+ followers across Instagram and TikTok. A partner who joins now isn't added later as an advert. You're part of the story from episode one.</p>
-    </div>
-
-    <h3>What your brand gets</h3>
-    <ul class="plist">
-      <li><b>Real, story-led content</b> – your product featured naturally in every episode, filmed on real roads, in real schools.</li>
-      <li><b>Social reach</b> – dedicated posts, reels and stories to 160K+ engaged followers on Instagram and TikTok.</li>
-      <li><b>A feel-good brand story</b> – your name linked to kindness, literacy and children across Asia and beyond.</li>
-      <li><b>Your logo here</b> – on this website and in the free books' partner thanks, seen by every family who downloads.</li>
-      <li><b>Content you can use</b> – footage and photos for your own channels, with full credit.</li>
-      <li><b>In-person moments</b> – visits to your showrooms or stores along the route, filmed and shared.</li>
-    </ul>
-
-    <h3>Ways to partner</h3>
-    <ul class="plist">
-      <li><b>Motorcycles</b> – a bike ready for me in each country I ride through.</li>
-      <li><b>Gear and tech</b> – cameras, action cams, laptops, riding gear, phones, luggage.</li>
-      <li><b>Travel and stays</b> – flights, ferries, hotels, fuel.</li>
-      <li><b>Printing books</b> – help put physical copies into children's hands.</li>
-      <li><b>Sponsorship</b> – support the journey directly as a named partner.</li>
-      <li><b>Something else?</b> I'm open to ideas that fit your brand.</li>
-    </ul>
-
-    <h3>Let's talk</h3>
-    <p>I'd love to meet for a coffee, or jump on a call, and work out what would suit you best.</p>
-    <div class="row">
-      <a class="btn primary" href="https://www.instagram.com/swoopermatt" target="_blank" rel="noopener">Message me on Instagram @swoopermatt</a>
-      <a class="btn ghost" href="https://youtu.be/oo4KjJrAkZw" target="_blank" rel="noopener">YouTube</a>
-    </div>
-    <p class="thanks">“I started with one small bird and a story. I'd love to ride the next chapter with you.” – Matt Owens</p>
-  </div>
-</section>
-
-
-
-<section class="wrap" style="padding:28px 20px 8px;font-size:15px"><h2 style="font-size:22px;margin:0 0 10px">The Story of Swoop in your language</h2><p style="margin:0 0 12px">The Story of Swoop is a free children's picture book and a true animal rescue story from New Zealand. Volunteer firefighter Matt Owens rescued a baby magpie, and his cat Mogli became her best friend. It was a #1 children's bestseller in New Zealand. Download the PDF free in 19 languages, to read at home or in class.</p><p lang="en" style="margin:.35em 0"><b>English:</b> A free children's picture book about a rescued magpie and her best friend, a cat. A true story from New Zealand. Free PDF download.</p><p lang="fr" style="margin:.35em 0"><b>Français:</b> Un livre illustré gratuit pour enfants : l'histoire vraie d'une pie sauvée et d'un chat. Téléchargement gratuit en PDF.</p><p lang="th" style="margin:.35em 0"><b>ไทย:</b> หนังสือภาพเด็กฟรี เรื่องจริงของนกแม็กพายที่ได้รับการช่วยชีวิตและแมว ดาวน์โหลด PDF ฟรี</p><p lang="lo" style="margin:.35em 0"><b>ລາວ:</b> ປຶ້ມນິທານຮູບພາບສຳລັບເດັກ ຟຣີ: ເລື່ອງຈິງຂອງນົກທີ່ໄດ້ຮັບການຊ່ວຍເຫຼືອ ແລະ ແມວ. ດາວໂຫຼດ PDF ຟຣີ.</p><p lang="es" style="margin:.35em 0"><b>Español:</b> Un libro ilustrado infantil gratuito: la historia real de una urraca rescatada y un gato. Descarga gratis en PDF.</p><p lang="pt" style="margin:.35em 0"><b>Português:</b> Um livro ilustrado infantil gratuito: a história verdadeira de uma pega resgatada e de um gato. Download grátis em PDF.</p><p lang="de" style="margin:.35em 0"><b>Deutsch:</b> Ein kostenloses Bilderbuch für Kinder: die wahre Geschichte einer geretteten Elster und einer Katze. Kostenloser PDF-Download.</p><p lang="it" style="margin:.35em 0"><b>Italiano:</b> Un libro illustrato gratuito per bambini: la storia vera di una gazza salvata e di un gatto. Scarica gratis il PDF.</p><p lang="id" style="margin:.35em 0"><b>Bahasa Indonesia:</b> Buku cerita bergambar anak gratis: kisah nyata seekor burung yang diselamatkan dan seekor kucing. Unduh PDF gratis.</p><p lang="ms" style="margin:.35em 0"><b>Bahasa Melayu:</b> Buku cerita bergambar kanak-kanak percuma: kisah benar seekor burung yang diselamatkan dan seekor kucing. Muat turun PDF percuma.</p><p lang="fil" style="margin:.35em 0"><b>Filipino:</b> Libreng picture book pambata: ang totoong kuwento ng isang ibong nailigtas at ng isang pusa. Libreng i-download ang PDF.</p><p lang="vi" style="margin:.35em 0"><b>Tiếng Việt:</b> Sách tranh thiếu nhi miễn phí: câu chuyện có thật về một chú chim ác là được cứu và một chú mèo. Tải PDF miễn phí.</p><p lang="zh" style="margin:.35em 0"><b>中文:</b> 免费儿童绘本：一只获救的喜鹊和一只猫的真实故事。免费下载PDF。</p><p lang="ja" style="margin:.35em 0"><b>日本語:</b> 無料の子ども向け絵本：助けられたカササギと、ねこの本当のお話。PDFを無料でダウンロード。</p><p lang="ko" style="margin:.35em 0"><b>한국어:</b> 무료 어린이 그림책: 구조된 까치와 고양이의 실제 이야기. PDF 무료 다운로드.</p><p lang="hi" style="margin:.35em 0"><b>हिन्दी:</b> बच्चों के लिए मुफ़्त चित्र पुस्तक: बचाई गई एक मैगपाई चिड़िया और एक बिल्ली की सच्ची कहानी। PDF मुफ़्त डाउनलोड करें।</p><p lang="ru" style="margin:.35em 0"><b>Русский:</b> Бесплатная детская книжка с картинками: правдивая история спасённой сороки и кота. Скачайте PDF бесплатно.</p><p lang="ar" dir="rtl" style="margin:.35em 0"><b>العربية:</b> كتاب مصوّر مجاني للأطفال: القصة الحقيقية لطائر عقعق تم إنقاذه وقط. حمّل ملف PDF مجانًا.</p></section>
-<section class="band sup" id="supporters">
-  <h2>Contributors and Supporters</h2>
-  <p>Thank you. You help put free books in children’s hands.</p>
-  <ul><li><bdi>Dr Puengie Kornkanok</bdi></li><li><bdi>Randal</bdi></li><li><bdi>Leanne</bdi></li><li><bdi>Amy</bdi></li><li><bdi>Amanda T.</bdi></li><li><bdi>Amanda B.</bdi></li><li><bdi>Louise</bdi></li><li><bdi>Silverio</bdi></li><li><bdi>Jean-Paul</bdi></li><li><bdi>Leslie</bdi></li><li><bdi>Linda</bdi></li><li><bdi>Matthew</bdi></li></ul>
-  <p><a href="https://www.instagram.com/swoopermatt" target="_blank" rel="noopener">Have you donated or helped? Message me on Instagram and I’ll add your name.</a></p>
-</section>
-
-<footer>
-  <div class="wrap">© Matt Owens. All rights reserved. The Story of Swoop is free. These books may not be sold or used commercially, or for any personal gain. The Story of Swoop illustrations by Emma Gustafson. Firefighter Matt and the Bag of Seeds illustrated with AI.</div>
-  <div class="wrap legal" style="margin-top:12px;font-size:14px;opacity:.9"><b>Privacy:</b> this page doesn’t ask for your details and uses no tracking or advertising. Its fonts load from Google Fonts, and The Dodo’s video plays from YouTube, which has its own privacy policy. If you donate, PayPal or Wise handles the payment under its own privacy policy, and the books open in Google Drive. <b>Terms:</b> The Story of Swoop is free for personal, family and classroom use. Please don’t sell the books or use them commercially. Questions? Message @swoopermatt on Instagram.</div>
-</footer>
-
-<script>
-{
-  const BOOKS = [
-    ["English","English","Swoop_English.pdf"],
-    ["Français","French","Swoop_Francais.pdf"],
-    ["ไทย","Thai","Swoop_Thai.pdf"],
-    ["ລາວ","Lao","Swoop_Lao.pdf"],
-    ["Español","Spanish","Swoop_Espanol.pdf"],
-    ["Português","Portuguese","Swoop_Portugues.pdf"],
-    ["Deutsch","German","Swoop_Deutsch.pdf"],
-    ["Italiano","Italian","Swoop_Italiano.pdf"],
-    ["Bahasa Indonesia","Indonesian","Swoop_Bahasa_Indonesia.pdf"],
-    ["Bahasa Melayu","Malay","Swoop_Bahasa_Melayu.pdf"],
-    ["Filipino","Filipino","Swoop_Filipino.pdf"],
-    ["Tiếng Việt","Vietnamese","Swoop_Tieng_Viet.pdf"],
-    ["中文","Chinese (Simplified)","Swoop_Chinese.pdf"],
-    ["日本語","Japanese","Swoop_Japanese.pdf"],
-    ["한국어","Korean","Swoop_Korean.pdf"],
-    ["हिन्दी","Hindi","Swoop_Hindi.pdf"],
-    ["Русский","Russian","Swoop_Russkiy.pdf"],
-    ["العربية","Arabic","Swoop_Arabic.pdf"],
-    ["Magyar","Hungarian","Swoop_Magyar.pdf"]
-  ];
-  const grid = document.getElementById("grid");
-  const empty = document.getElementById("empty");
-  const q = document.getElementById("q");
-  grid.innerHTML = BOOKS.map(([nat, en, file], i) => `
-    <article class="lang" data-k="${(nat + " " + en).toLowerCase()}">
-      <div><div class="native" ${en === "Arabic" ? 'dir="rtl"' : ""}>${nat}</div><div class="en">${en}</div></div>
-      <div class="acts">
-        <a class="btn dark dl" id="dl-${i}" href="pdf/${file}" target="_blank" rel="noopener" data-file="${file}">Download</a>
-      </div>
-      <div class="status" id="st-${i}" aria-live="polite"></div>
-    </article>`).join("");
-
-  const shelf = document.getElementById("shelf");
-  for (const a of document.querySelectorAll('a[href="#books"]')) {
-    a.addEventListener("click", (ev) => { ev.preventDefault(); shelf.open = true; shelf.scrollIntoView({ behavior: "smooth", block: "start" }); });
-  }
-  q.addEventListener("input", () => {
-    const v = q.value.trim().toLowerCase(); let n = 0;
-    for (const c of grid.children) { const ok = !v || c.dataset.k.includes(v); c.style.display = ok ? "" : "none"; if (ok) n++; }
-    empty.style.display = n ? "none" : "block";
-  });
-
-  // Each language opens its own PDF in Google Drive.
-  const DRIVE = "#books";
-  // Newest editions live on this site.
-  const OWN = {English: "pdf/Swoop_English.pdf", Thai: "pdf/Swoop_Thai.pdf", Magyar: "pdf/Swoop_Magyar.pdf"};
-  const IDS = {"English": "1CPnGrU3H22RrWNFAn2utb0e0dbXNFPFO", "Francais": "1atFnUZTLp4-WrPcLUDxKq31ECErlG4JQ", "Thai": "1ZhCfy-pBRvlejQRn0a--PW5DvOEP5OzO", "Lao": "1F5CddKyc67X9cTbDPrOCEBtK7vruDuH7", "Espanol": "1XT27VOp4yK0b8ONtakuY_qk4EYG34_FP", "Portugues": "1HR_2epAqkZuhki8ZInSVDhE2zUCPKETN", "Deutsch": "1kbRPiQsdyPj46hQ83iBSc0Zsf5_x-lMA", "Italiano": "1cyTDymLf8a9o6iaYQj4swpSa_R2A3Ldh", "Bahasa_Indonesia": "1gLZBn32yLNLRKzIqKjvmJQwhSTDHic_7", "Bahasa_Melayu": "1ZPOaRQAtLWyB3n0YEBQR_mHRrD8Y0YpM", "Filipino": "1L3zgFSGkYFkejjKF-LrHpDD4-ZpUAxrq", "Tieng_Viet": "1q0WMAjpDycS-F1pFJ7pnKxm1YE8r4XF2", "Chinese": "1m8P6yMbYBQvGuNDAk3exYKMKSWsmzmvi", "Japanese": "1IiUBEzFs3emHBLsNZFG_vqH5cpP6je6S", "Korean": "12JyROGJV6zS--fMZkiYdMV11GnzhvCao", "Hindi": "1fyYGoq3rWALNDmN401WBguY3oBHJ-JFQ", "Russkiy": "1th92rCBRqHEzY5kJWP1LJ7Mjk4rVN4yt", "Arabic": "1DQIsAzXEClXvvFJQc1MMP8DeHVP9YmTb"};
-  for (const a of grid.querySelectorAll("a.dl")) {
-    const key = a.dataset.file.replace(/^Swoop_/, "").replace(/\.pdf$/, "");
-    a.href = OWN[key] || (IDS[key] ? "https://drive.google.com/file/d/" + IDS[key] + "/view" : DRIVE);
-    a.target = "_blank"; a.rel = "noopener";
-    a.textContent = "Download";
-  }
-}
-</script>
-<script>
-{
-  const ON = "Sound on", OFF = "Tap for sound";
-  const vs = [...document.querySelectorAll(".vbox video:not([data-plain])")];
-  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const seen = new IntersectionObserver((es) => {
-    for (const e of es) {
-      const v = e.target;
-      if (e.isIntersecting && e.intersectionRatio >= 0.5) { if (!still) v.play().catch(() => {}); }
-      else v.pause();
-    }
-  }, { threshold: [0, 0.5] });
-  for (const v of vs) {
-    seen.observe(v);
-    const b = v.parentNode.querySelector(".snd"), t = b.querySelector("span");
-    const show = () => { b.classList.toggle("on", !v.muted); t.textContent = v.muted ? OFF : ON; };
-    b.addEventListener("click", () => {
-      v.muted = !v.muted;
-      if (!v.muted) { for (const o of vs) if (o !== v) o.muted = true; v.play().catch(() => {}); }
-      show();
-    });
-    v.addEventListener("volumechange", show);
-  }
-}
-</script>
-</body>
-</html>
+<script>{
+const B=[["English","en","1CPnGrU3H22RrWNFAn2utb0e0dbXNFPFO"],["Français","fr","1atFnUZTLp4-WrPcLUDxKq31ECErlG4JQ"],["ไทย","th","1ZhCfy-pBRvlejQRn0a--PW5DvOEP5OzO"],["ລາວ","lo","1F5CddKyc67X9cTbDPrOCEBtK7vruDuH7"],["Español","es","1XT27VOp4yK0b8ONtakuY_qk4EYG34_FP"],["Português","pt","1HR_2epAqkZuhki8ZInSVDhE2zUCPKETN"],["Deutsch","de","1kbRPiQsdyPj46hQ83iBSc0Zsf5_x-lMA"],["Italiano","it","1cyTDymLf8a9o6iaYQj4swpSa_R2A3Ldh"],["Bahasa Indonesia","id","1gLZBn32yLNLRKzIqKjvmJQwhSTDHic_7"],["Bahasa Melayu","ms","1ZPOaRQAtLWyB3n0YEBQR_mHRrD8Y0YpM"],["Filipino","fil","1L3zgFSGkYFkejjKF-LrHpDD4-ZpUAxrq"],["Tiếng Việt","vi","1q0WMAjpDycS-F1pFJ7pnKxm1YE8r4XF2"],["中文","zh","1m8P6yMbYBQvGuNDAk3exYKMKSWsmzmvi"],["日本語","ja","1IiUBEzFs3emHBLsNZFG_vqH5cpP6je6S"],["한국어","ko","12JyROGJV6zS--fMZkiYdMV11GnzhvCao"],["हिन्दी","hi","1fyYGoq3rWALNDmN401WBguY3oBHJ-JFQ"],["Русский","ru","1th92rCBRqHEzY5kJWP1LJ7Mjk4rVN4yt"],["العربية","ar","1DQIsAzXEClXvvFJQc1MMP8DeHVP9YmTb"],["Magyar","hu",""]];
+const $=i=>document.getElementById(i),chips=$("chips");
+chips.innerHTML=B.map(([n,c],i)=>`<button type="button" lang="${c}" data-i="${i}">${n}</button>`).join("");
+const set=(i,own)=>{$("nat").textContent=B[i][0];$("nat").lang=B[i][1];$("get").href=({en:"pdf/Swoop_English.pdf",th:"pdf/Swoop_Thai.pdf",hu:"pdf/Swoop_Magyar.pdf"})[B[i][1]]||"https://drive.google.com/file/d/"+B[i][2]+"/view";$("hint").textContent=own?"Your language":"You picked";for(const b of chips.children)b.setAttribute("aria-pressed",b.dataset.i==i)};
+chips.addEventListener("click",e=>{const b=e.target.closest("button");if(b){set(+b.dataset.i);$("more").open=false}});
+let me=(navigator.language||"en").toLowerCase().split("-")[0];if(me=="tl")me="fil";const k=B.findIndex(b=>b[1]==me);set(k<0?0:k,k>=0);
+$("names").innerHTML=["Dr Puengie Kornkanok","Randal","Leanne","Amy","Amanda T.","Amanda B.","Louise","Silverio","Jean-Paul","Leslie","Linda","Matthew"].map(n=>`<span>${n}</span>`).join(" · ");
+$("share").addEventListener("click",async e=>{const u="https://swoopermatt.com",b=e.currentTarget;try{if(navigator.share)return await navigator.share({title:"The Story of Swoop",text:"The Story of Swoop is free for every child, in 19 languages.",url:u})}catch(x){if(x.name=="AbortError")return}try{await navigator.clipboard.writeText(u);b.textContent="Link copied"}catch(x){b.textContent="swoopermatt.com"}});
+$("play").addEventListener("click",e=>{e.preventDefault();const f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/OAK0n13uF3Y?autoplay=1&playsinline=1&rel=0";f.title=e.currentTarget.getAttribute("aria-label");f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.referrerPolicy="strict-origin-when-cross-origin";f.className="yt";e.currentTarget.replaceWith(f)});
+const v=$("ride");if(matchMedia("(prefers-reduced-motion:reduce)").matches){v.removeAttribute("autoplay");v.pause()}
+const L=document.querySelector(".lang");document.addEventListener("click",e=>{if(!L.contains(e.target))L.open=false});
+}</script></body></html>
