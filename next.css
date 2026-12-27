@@ -28,3 +28,16 @@
 .real b{font-size:20px;font-weight:800;white-space:nowrap}.real small{display:block;font-size:15px;font-weight:800;margin-top:5px;color:#a8431a;white-space:nowrap}
 .pair{position:relative}.ride .real{left:max(5vw,20px);top:26px}
 .pair .real{top:auto;bottom:-10px;left:50%;transform:translateX(-50%) rotate(-4deg)}
+
+/* five books, the second edition of Swoop as the feature in the middle */
+#new-book ul{grid-template-columns:1fr 1fr;gap:44px 18px;max-width:620px}
+.series li .bk{width:100%}#new-book li.feat{grid-column:1/-1;background:#0a2f40;border-radius:28px;padding:30px 18px 28px;box-shadow:0 0 0 3px #f8c63e}
+.series li.feat .bk{width:86%}.series li.feat>div:last-child{text-align:center}.series li.feat h3{font-size:clamp(28px,4vw,38px)}.series li.feat li p{margin-inline:auto}
+.series li:not(.feat) .cp{font-size:15.5px;line-height:1.3;min-height:2.6em}.series li:not(.feat) h3{font-size:clamp(19px,2vw,23px)}.series li:not(.feat) p{font-size:16px;line-height:1.4}.series li:not(.feat) .no b{display:block;font-size:20px;margin:0}
+@media(min-width:900px){#new-book ul{grid-template-columns:1fr 1.75fr 1fr;grid-template-rows:auto auto;max-width:1180px;gap:48px 40px;align-items:start}#new-book li.feat{grid-area:1/2/3/3;align-self:center;padding:40px 30px 36px}#new-book li:nth-child(1){grid-area:1/1}#new-book li:nth-child(2){grid-area:2/1}#new-book li:nth-child(4){grid-area:1/3}#new-book li:nth-child(5){grid-area:2/3}}
+/* the word Amazon, loud */
+.amz{font-family:var(--h);font-weight:800;letter-spacing:-.01em;unicode-bidi:isolate}
+.series .soon{padding:14px 30px 12px;font-size:20px;line-height:1.1;border-radius:26px}.series .soon .amz{display:block;font-size:clamp(50px,13vw,76px);line-height:1}
+.series .buy .amz{font-size:1.75em;line-height:1;color:#a8431a}
+.amzbar{display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline;justify-content:center;text-align:center;background:#f8c63e;color:#0a2f40;text-decoration:none;padding:18px 20px 16px;font:800 19px/1.2 var(--h)}
+.amzbar em{font-style:normal}.amzbar strong{font-weight:800}.amzbar .amz{font-size:clamp(34px,9vw,46px);line-height:1;vertical-align:-.06em}
