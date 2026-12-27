@@ -64,7 +64,7 @@ nav.hm>a.don{order:4}nav.hm>.ww{order:5}nav.top.hm>.soc{order:6;flex:1 1 0;min-w
 nav.hm .dw,nav.hm .d1{display:none}nav.hm .d2{display:block}
 nav.hm>a.don,.ww{font-size:13.5px;line-height:1.08;white-space:nowrap;text-align:center;justify-content:center;min-height:42px;padding:5px 9px 3px;border-radius:12px}nav.hm .d2{white-space:nowrap}.ww{flex-direction:column;gap:1px}
 nav.hm .soc a{width:30px;height:42px}nav.hm .soc svg{width:22px;height:22px}
-nav.hm .lang summary{min-height:42px;padding:8px 11px 6px;font-size:15.5px}nav.hm .shop summary{font-size:14px;padding-inline:9px;border-radius:12px}nav.hm .shop summary svg,nav.hm .shop summary::after{display:none}nav.hm>.lang:not(.shop):not(.idx) summary svg{display:none}
+nav.hm .lang summary{min-height:42px;padding:8px 11px 6px;font-size:15.5px}nav.hm .shop summary{font-size:14px;padding-inline:9px;border-radius:12px}nav.hm .shop summary svg,nav.hm .shop summary::after{display:none}
 nav.hm .lang{position:static}nav.hm .lang div{inset-inline:auto max(5vw,20px)!important;max-width:calc(100vw - 40px)}nav.hm .lang.shop div{inset-inline:20px!important}}
 @media(max-width:379px){nav.hm>a.don,.ww{font-size:12.5px;padding-inline:7px}nav.hm .soc a{width:26px}nav.hm .soc svg{width:20px}nav.hm .shop summary{font-size:13px;padding-inline:8px}nav.hm>a.hl{font-size:19px}}
 @media(max-width:339px){nav.top.hm{gap:4px;padding-inline:12px}nav.hm>a.don,.ww{font-size:11.5px;padding-inline:6px}nav.hm .soc a{width:23px}nav.hm .soc svg{width:18px}nav.hm .shop summary svg{display:none}nav.hm>.lang.idx summary{font-size:14px;padding-inline:9px}}
@@ -78,3 +78,13 @@ nav.hm>*{flex-shrink:0}nav.hm .lang summary svg{flex:none}
 @media(max-width:379px){nav.hm>a.hl{font-size:17px}nav.hm .soc svg{width:18px}nav.hm>a.don,.ww{font-size:12px;padding-inline:6px}nav.hm .shop summary{font-size:12.5px;padding-inline:7px}}
 @media(max-width:339px){nav.hm>a.hl{font-size:15.5px}nav.hm>a.don,.ww,nav.hm:lang(vi)>a.don,nav.hm:lang(vi)>.ww,nav.hm:lang(fil)>.ww{font-size:11px;padding-inline:5px}nav.hm .soc svg{width:16px}nav.hm .shop summary,nav.hm:lang(vi) .shop summary,nav.hm:lang(fil) .shop summary{font-size:11.5px;padding-inline:5px}nav.hm .lang summary{padding-inline:8px;font-size:14px}}
 @media(min-width:860px) and (max-width:1080px){nav.hm .d2 br{display:none}}
+@media(min-width:860px) and (max-width:1120px){nav.top.hm{gap:7px}nav.hm>a.hl{font-size:19px}nav.hm .soc a{width:30px}nav.hm .lang summary{padding-inline:10px}.ww{padding-inline:10px;font-size:13.5px}nav.hm>a.don{max-width:none;padding-inline:10px}nav.hm .dw{max-width:86px}}
+/* phones: globe, language and menu stay on one row */
+@media(max-width:859px){nav.hm>.lang:not(.shop) summary{gap:5px;padding-inline:9px;white-space:nowrap}nav.hm>.lang:not(.shop) summary svg{width:16px;flex:none}}
+@media(max-width:429px){nav.hm>a.hl{font-size:18px}}
+@media(max-width:379px){nav.hm>a.hl{font-size:16.5px}}
+@media(max-width:339px){nav.hm>a.hl{font-size:14px}nav.hm>.lang:not(.shop) summary{padding-inline:7px;font-size:13px}nav.hm>.lang:not(.shop) summary svg{width:14px}}
+/* the real Swoop video plays without sound on screen; tap for sound */
+.play .auto{position:absolute;top:50%;left:50%;height:100%;aspect-ratio:16/9;transform:translate(-50%,-50%);border:0;opacity:0;transition:opacity .4s;pointer-events:none}.play .auto.go{opacity:1}.play .real,.play .snd{z-index:2}
+.snd{position:absolute;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;background:var(--swoop);color:#1c0e00;display:none;place-items:center}.snd svg{width:28px}.play.live .snd{display:grid}.play.live::after{display:none}
+@media(max-width:379px){nav.hm:lang(ja)>a.hl,nav.hm:lang(ja)>.lang:not(.shop) summary{font-size:14px}}
