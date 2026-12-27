@@ -63,7 +63,7 @@ nav.hm .dw{font:700 14.5px/1.2 var(--b);text-align:center;text-wrap:balance}.brk
 .real b{font-size:14px;font-weight:700}.real small{display:inline;font-size:12px;margin:0;font-weight:800}
 .pair .real{border-radius:22px 0 13px 0}
 nav.hm>a.l{display:none!important}nav.hm .btn{white-space:nowrap}
-@media(max-width:859px){nav.hm>a.hl{order:0;font-size:23px}nav.hm>.lang:not(.shop):not(.idx){order:1}nav.hm>.lang.idx{order:2}nav.hm>.brk{order:3}nav.hm>.don{order:4}nav.hm>.dw{order:5;font-size:16px}nav.hm>.shop{order:6}nav.hm>.lang:not(.shop):not(.idx) summary svg{display:none}nav.hm .lang div{inset-inline:auto max(5vw,20px)!important}nav.hm .lang.shop div{inset-inline:20px!important}}
+@media(max-width:859px){nav.hm>a.hl{order:0;font-size:23px}nav.hm>.lang:not(.shop):not(.idx){order:1}nav.hm>.lang.idx{order:2}nav.hm>.brk{order:3}nav.hm>.don{order:4}nav.hm>.dw{order:5;font-size:16px}nav.hm>.shop{order:6}nav.hm .lang div{inset-inline:auto max(5vw,20px)!important}nav.hm .lang.shop div{inset-inline:20px!important}}
 @media(max-width:359px){nav.hm>a.hl{font-size:19px}nav.hm>.dw{font-size:14px}}
 .ww small{display:block;font:700 12.5px/1.1 var(--b);opacity:.95}.ww{padding-block:5px 4px}
 @media(max-width:859px){nav.top.hm{gap:5px 8px;padding-block:5px}nav.hm .lang summary,nav.hm>a.don,.ww{min-height:42px;padding-block:8px 6px}.ww{padding-block:4px 3px}.wsoc{padding-bottom:7px}.wsoc .soc a{height:42px}nav.hm .dw{min-width:0}}
@@ -71,3 +71,8 @@ nav.hm>a.l{display:none!important}nav.hm .btn{white-space:nowrap}
 @media(max-width:359px){nav.hm>a.hl{font-size:18px}nav.hm>.dw{font-size:12px}nav.hm>a.don,nav.hm .lang summary{font-size:14px;padding-inline:9px}.wsoc .soc a{width:36px}}
 @media(min-width:860px) and (max-width:1180px){nav.hm .btn{display:none}nav.hm>a.hl{flex:none}nav.hm .dw{max-width:120px}}
 @media(max-width:859px){nav.hm .lang{position:static}nav.hm .lang div{inset-inline:auto max(5vw,20px)!important;max-width:calc(100vw - 40px)}}
+/* phones: globe, language and menu stay on one row */
+@media(max-width:859px){nav.top.hm{column-gap:6px}nav.hm>.lang:not(.shop) summary{gap:5px;padding-inline:10px;white-space:nowrap}nav.hm>.lang:not(.shop) summary svg{width:17px;flex:none}nav.hm>a.hl{white-space:nowrap;margin-inline-end:auto}}
+@media(max-width:429px){nav.hm>a.hl{font-size:20px}}
+@media(max-width:379px){nav.hm>a.hl{font-size:18px}}
+@media(max-width:359px){nav.hm>a.hl{font-size:15.5px}nav.hm>.lang:not(.shop) summary{padding-inline:8px}}
