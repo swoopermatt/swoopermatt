@@ -24,3 +24,7 @@
 @keyframes drift{to{transform:scale(1.07) translateY(-1%)}}@keyframes nod{to{transform:rotate(5deg)}}
 @media(prefers-reduced-motion:reduce){.bk .b,.bk .lf{transition:none}}
 .series{overflow:clip}
+.real{position:absolute;z-index:3;left:14px;top:18px;background:#fdf3dc;color:#04112a;border:3px solid #ffd25a;border-radius:13px;padding:9px 14px 7px;font-family:var(--h);line-height:1;text-align:center;transform:rotate(-4deg);box-shadow:0 5px 14px #0005;pointer-events:none}
+.real b{font-size:20px;font-weight:800;white-space:nowrap}.real small{display:block;font-size:15px;font-weight:800;margin-top:5px;color:#a8431a;white-space:nowrap}
+.pair{position:relative}.ride .real{left:max(5vw,20px);top:26px}
+.pair .real{top:auto;bottom:-10px;left:50%;transform:translateX(-50%) rotate(-4deg)}
