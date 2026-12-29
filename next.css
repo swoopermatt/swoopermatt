@@ -88,3 +88,7 @@ nav.hm>*{flex-shrink:0}nav.hm .lang summary svg{flex:none}
 .play .auto{position:absolute;top:50%;left:50%;height:100%;aspect-ratio:16/9;transform:translate(-50%,-50%);border:0;opacity:0;transition:opacity .4s;pointer-events:none}.play .auto.go{opacity:1}.play .real,.play .snd{z-index:2}
 .snd{position:absolute;right:14px;bottom:14px;width:52px;height:52px;border-radius:50%;background:var(--swoop);color:#1c0e00;display:none;place-items:center}.snd svg{width:28px}.play.live .snd{display:grid}.play.live::after{display:none}
 @media(max-width:379px){nav.hm:lang(ja)>a.hl,nav.hm:lang(ja)>.lang:not(.shop) summary{font-size:14px}}
+/* Swoop video and Christmas Eve call-out: play by themselves, edge to edge on phones */
+.play .own{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%;opacity:0;pointer-events:none}.play.own-on .own{opacity:1}.play.own-on::after{display:none}.play.own-on .snd{display:grid}.eve .vf{cursor:pointer}.eve .vf .full{pointer-events:auto;z-index:4}
+@media(max-width:700px){#story{padding:0 0 52px}#story .two>div{padding-inline:max(5vw,20px)}#story .play,#story .yt{width:100%;border-radius:0}#story .play img{aspect-ratio:16/9}#story .play .auto{width:100%;height:100%}
+.eve#christmas-eve .in{padding:0 0 48px}.eve#christmas-eve .in>div:not(.vf){padding-inline:max(5vw,20px)}.eve#christmas-eve .vf{width:100%;max-width:none;height:auto;margin:0;border-radius:0;box-shadow:none}}
